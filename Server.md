@@ -1,4 +1,4 @@
-*Debian8服务器端的设置*
+*Debian服务器端的设置*
 # 1. 更改SSH端口
 1. 运行命令`vi /etc/ssh/sshd_config`
 2. 将`Port 22`改成`Port XXX`（关于vi编辑器的使用方法可以参考[这个页面](https://www.ibm.com/developerworks/cn/linux/l-lpic1-v3-103-8/)）
