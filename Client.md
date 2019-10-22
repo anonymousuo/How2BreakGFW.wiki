@@ -2,7 +2,6 @@
 # 目录
 - [什么是科学上网？](#-%E4%BB%80%E4%B9%88%E6%98%AF%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91)
 - [Brook - 主推的代理软件](#-brook---%E4%B8%BB%E6%8E%A8%E7%9A%84%E4%BB%A3%E7%90%86%E8%BD%AF%E4%BB%B6)
-- [Tor Browser - 专注于匿名和安全的浏览器](#-tor-browser---%E4%B8%93%E6%B3%A8%E4%BA%8E%E5%8C%BF%E5%90%8D%E5%92%8C%E5%AE%89%E5%85%A8%E7%9A%84%E6%B5%8F%E8%A7%88%E5%99%A8)
 ---
 # ※ 什么是科学上网？
 1. [中文维基百科对科学上网的介绍](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5)（[网页截图](https://github.com/anonymousuo/Storage/raw/master/image/FireShot%20Capture%20001%20-%20%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5%20-%20%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%EF%BC%8C%E8%87%AA%E7%94%B1%E7%9A%84%E7%99%BE%E7%A7%91%E5%85%A8%E4%B9%A6%20-%20zh.wikipedia.org.png)）
@@ -33,13 +32,5 @@
 ## 5. iOS客户端使用方法
 参考Android客户端使用方法【[返回目录](#%E7%9B%AE%E5%BD%95)】
 ## 6. Debian客户端使用方法
-1. 在终端运行命令`wget https://github.com/txthinking/brook/releases/download/v20190601/brook && chmod +x brook` **或** 直接[下载](#2-%E4%B8%8B%E8%BD%BD)并在终端运行命令`chmod +x dir_of_brook`（`dir_of_brook`是brook的文件路径，下同）
-2. 在终端运行命令`nohup dir_of_brook client -l 127.0.0.1:1080 -i 127.0.0.1 -s IP:Port -p password`
-# ※ Tor Browser - 专注于匿名和安全的浏览器
-## 1. 介绍
-1. [中文维基百科](https://zh.wikipedia.org/zh-cn/Tor)（[网页截图](https://raw.githubusercontent.com/anonymousuo/Storage/master/image/screencapture-zh-wikipedia-org-wiki-Tor.png)）
-2. [官网](https://www.torproject.org/zh-CN/)
-## 2. 下载
-[Windows客户端](https://www.torproject.org/dist/torbrowser/8.5.5/torbrowser-install-win64-8.5.5_zh-CN.exe)（[下载页面](https://www.torproject.org/zh-CN/download/languages/)）
-## 3. Windows客户端使用方法
-参考[编程随想的博客](https://program-think.blogspot.com/2018/04/gfw-tor-browser-7.5-meek.html)（[网页截图](https://raw.githubusercontent.com/anonymousuo/Storage/master/image/screencapture-program-think-blogspot-2018-04-gfw-tor-browser-7-5-meek-html.png)）【[返回目录](#%E7%9B%AE%E5%BD%95)】
+1. 在终端运行命令`wget https://github.com/txthinking/brook/releases/download/v20190601/brook && chmod +x brook` **或** 直接[下载](#2-%E4%B8%8B%E8%BD%BD)并在终端运行命令`chmod +x brook`（在brook所在目录打开终端运行命令）
+2. 在终端运行命令`nohup brook client -l 127.0.0.1:1080 -i 127.0.0.1 -s IP:Port -p Password`（在brook所在目录打开终端运行命令，IP是IP地址，Port是端口，Password是密码）
