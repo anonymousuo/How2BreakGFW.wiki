@@ -30,7 +30,7 @@
 ## 4. Android客户端使用方法  
 安装好软件并打开，在 **服务器** 栏填入IP地址和端口号，格式为 **IP:端口**，在 **密码** 栏填入密码，点击 **开启**（和Windows客户端使用方法一致）。您可以通过点击16次版本号开启模式选项，有“全局”、“白名单”、“黑名单”和“TCP-Only”四种模式供选择，建议使用默认的“白名单”模式（参见[官方说明](https://github.com/txthinking/brook/wiki/Mode-in-Brook-GUI-client#android-gui-client)）。如果在“白名单”模式下网页打不开，可以使用“全局模式”，如果仍打不开，则不是GFW的问题。
 ## 5. iOS客户端使用方法
-参考Android客户端使用方法【[返回目录](#%E7%9B%AE%E5%BD%95)】
+参考Android客户端使用方法
 ## 6. Debian客户端使用方法
 1. 在终端运行命令`wget https://github.com/txthinking/brook/releases/download/v20190601/brook && chmod +x brook` **或** 直接[下载](#2-%E4%B8%8B%E8%BD%BD)并在终端运行命令`chmod +x brook`（在brook所在目录打开终端运行命令）
-2. 在终端运行命令`nohup brook client -l 127.0.0.1:1080 -i 127.0.0.1 -s IP:Port -p Password`（在brook所在目录打开终端运行命令，IP是IP地址，Port是端口，Password是密码）
+2. 在终端运行命令`nohup brook client -l 127.0.0.1:1080 -i 127.0.0.1 -s IP:Port -p Password`（在brook所在目录打开终端运行命令，IP是IP地址，Port是端口，Password是密码）【[返回目录](#%E7%9B%AE%E5%BD%95)】
