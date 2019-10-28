@@ -10,7 +10,7 @@
 ## 1. 介绍
 [Brook的GitHub主页](https://github.com/txthinking/brook)
 ## 2. 下载
-一般而言点击 *备份* 可以不用梯子下载：  
+一般而言点击**备份**可以不用梯子下载：  
 1. [Windows客户端](https://github.com/txthinking/brook/releases/download/v20190601/Brook.exe)（[下载页面](https://github.com/txthinking/brook/releases)，[备份](https://github.com/anonymousuo/Storage/raw/master/software/Brook.exe)，[v20190401](https://github.com/anonymousuo/Storage/raw/master/software/Brook_v20190401.exe)） 
 2. [Android客户端](https://github.com/txthinking/brook/releases/download/v20190601/Brook.apk)（[下载页面](https://github.com/txthinking/brook/releases)，[备份](https://github.com/anonymousuo/Storage/raw/master/software/Brook.apk)）  
 3. [iOS客户端](https://apps.apple.com/us/app/brook-a-cross-platform-proxy/id1216002642)（只能用**非中国大陆**账户登录App Store下载）
@@ -23,7 +23,7 @@
 5. 设置"proxy"情景模式，代理协议：SOCKS5，代理服务器：127.0.0.1，代理端口：1080。如下图所示：  
 ![](https://github.com/anonymousuo/Storage/raw/master/image/proxy.png)
 6. 重复步骤3，在弹出的框中设置情景模式名称为 **auto switch**（名称随意）并选择情景模式的类型为 **自动切换模式**
-7. 点击 **+添加规则列表**，并设置*auto switch*自动切换模式。在 **(按照规则列表匹配请求)** 选择*proxy*，在 **默认情景模式** 选择*直接连接*，在 **规则列表网址** 中填入https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt  
+7. 点击 **+添加规则列表**，并设置**auto switch**自动切换模式。在 **(按照规则列表匹配请求)** 选择 **proxy**，在 **默认情景模式** 选择 **直接连接**，在 **规则列表网址** 中填入https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt  
 ![](https://github.com/anonymousuo/Storage/raw/master/image/auto%20switch.png)
 8. 点击左侧栏 **界面**，并将 **切换选项** 中的 **初始情景模式** 设置为 **auto switch**
 9. 点击浏览器插件栏中的插件图标并选择 **auto switch**
