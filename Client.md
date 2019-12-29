@@ -33,4 +33,4 @@
 参考Android客户端使用方法
 ## 6. Debian客户端使用方法
 1. 在终端运行命令`wget https://github.com/txthinking/brook/releases/download/v20190601/brook && chmod +x brook` **或** 直接[下载](#2-%E4%B8%8B%E8%BD%BD)并在终端运行命令`chmod +x brook`（在brook所在目录打开终端运行命令）
-2. 在终端运行命令`nohup brook client -l 127.0.0.1:1080 -i 127.0.0.1 -s IP:Port -p Password`（在brook所在目录打开终端运行命令，IP是IP地址，Port是端口，Password是密码）【[返回目录](#%E7%9B%AE%E5%BD%95)】
+2. 在终端运行命令`nohup brook client -l 127.0.0.1:1080 -i 127.0.0.1 -s IP:Port -p Password`（在brook所在目录打开终端运行命令，IP是IP地址，Port是端口，Password是密码）
