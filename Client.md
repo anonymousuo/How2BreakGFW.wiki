@@ -11,12 +11,12 @@
 [Brook的GitHub主页](https://github.com/txthinking/brook)
 ## 2. 下载
 一般而言点击**备份**可以不用梯子下载：  
-1. [Windows客户端](https://github.com/txthinking/brook/releases/download/v20190601/Brook.exe)（[下载页面](https://github.com/txthinking/brook/releases)，[备份](https://github.com/anonymousuo/Storage/raw/master/software/Brook.exe)，[v20190401](https://github.com/anonymousuo/Storage/raw/master/software/Brook_v20190401.exe)） 
-2. [Android客户端](https://github.com/txthinking/brook/releases/download/v20190601/Brook.apk)（[下载页面](https://github.com/txthinking/brook/releases)，[备份](https://github.com/anonymousuo/Storage/raw/master/software/Brook.apk)）  
+1. [Windows客户端（命令行版本）](https://github.com/txthinking/brook/releases/download/v20200102/brook_windows_amd64.exe)（[下载页面](https://github.com/txthinking/brook/releases)，[备份](https://github.com/anonymousuo/Storage/raw/master/software/brook)） 
+2. [Android客户端](https://github.com/txthinking/brook/releases/download/v20200102/Brook.apk)（[下载页面](https://github.com/txthinking/brook/releases)）  
 3. [iOS客户端](https://apps.apple.com/us/app/brook-a-cross-platform-proxy/id1216002642)（只能用**非中国大陆**账户登录App Store下载）
-4. [Debian客户端](https://github.com/txthinking/brook/releases/download/v20190601/brook)（[下载页面](https://github.com/txthinking/brook/releases)，[备份](https://github.com/anonymousuo/Storage/raw/master/software/brook)）
-## 3. Windows客户端使用方法
-1. 安装软件并双击运行，在第一行填入 **IP:端口**（如1.2.3.4:80），在第二行填入 **密码**，点击 **Connect**。一般而言如果浏览器使用**系统代理**的话就可以直接科学上网了。这里需要说明的是，Brook的Windows客户端默认开启本地的1080端口且使用内置的白名单设置（参见[官方说明](https://github.com/txthinking/brook/wiki/Mode-in-Brook-GUI-client#macoswindows-gui-client)）。虽然官方也在不断更新白名单，但为了使得代理规则具有更高的**可定制性**，您可以参考接下来的步骤进行设定
+4. [Debian客户端](https://github.com/txthinking/brook/releases/download/v20200102/brook)（[下载页面](https://github.com/txthinking/brook/releases)，[备份](https://github.com/anonymousuo/Storage/raw/master/software/brook_windows_amd64.exe)）
+## 3. Windows客户端使用方法（命令行版本）
+1. 参考[官方说明](https://github.com/txthinking/brook#client)，在客户端同一目录新建文本文档，输入`brook_windows_amd64.exe client -l 127.0.0.1:1080 -i 127.0.0.1 -s server_address:port -p password`，另存为`.bat`格式，用时双击即可。
 2. 安装浏览器插件[SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)。Chrome浏览器点击[这个页面](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif)安装，FireFox浏览器点击[这个页面](https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/)安装
 3. 安装好浏览器插件后打开插件设置页面，点击左侧栏 **+新建情景模式...**
 4. 在弹出的框中设置情景模式名称为 **proxy**（名称随意）并选择情景模式的类型为 **代理服务器**
@@ -32,5 +32,5 @@
 ## 5. iOS客户端使用方法
 参考Android客户端使用方法
 ## 6. Debian客户端使用方法
-1. 在终端运行命令`wget https://github.com/txthinking/brook/releases/download/v20190601/brook && chmod +x brook` **或** 直接[下载](#2-%E4%B8%8B%E8%BD%BD)并在终端运行命令`chmod +x brook`（在brook所在目录打开终端运行命令）
-2. 在终端运行命令`nohup brook client -l 127.0.0.1:1080 -i 127.0.0.1 -s IP:Port -p Password`（在brook所在目录打开终端运行命令，IP是IP地址，Port是端口，Password是密码）
+1. 在终端运行命令`wget https://github.com/txthinking/brook/releases/download/v20190601/brook && chmod +x brook` **或** 直接[下载](#2-%E4%B8%8B%E8%BD%BD)并在客户端同一目录打开终端运行命令`chmod +x brook`
+2. 参考[官方说明](https://github.com/txthinking/brook#client)，在客户端同一目录打开终端运行命令`nohup brook client -l 127.0.0.1:1080 -i 127.0.0.1 -s server_address:port -p password`
