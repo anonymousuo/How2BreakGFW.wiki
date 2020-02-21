@@ -72,11 +72,10 @@
 `GeoIPv6File .\Data\geoip6`  
 `ExcludeNodes {cn},{hk},{mo},{kp},{ir},{sy},{pk},{cu},{vn},{ru},{by}`
 *** 
-④ 运行Brook或geph。  
 ④ 删除原`Data`文件夹。  
 ⑤ 在`Tor`文件夹中新建一个`.bat`文件，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)输入如下代码： 
 ***
 `@echo off`  
 `.\tor.exe -f .\Data\torrc --DataDirectory .\Data`  
 ***
-使用时双击运行该`bat`文件即可。
+使用时先运行Brook或geph再双击运行该`bat`文件即可。
