@@ -65,14 +65,13 @@
 下载[Windows客户端（CLI）](https://www.torproject.org/dist/torbrowser/9.0.5/tor-win32-0.4.2.6.zip)，解压后如下操作：  
 ① 在`Tor`文件夹中新建一个`Data`文件夹。  
 ② 把原`Data\Tor`文件夹中的`geoip`和`geoip6`复制到新的`Data`文件夹中。  
-③ 在新`Data`文件夹中新建一个`torrc`文件，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)输入如下代码： 
+③ 在新`Data`文件夹中新建一个`torrc`文件，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)输入如下代码（若使用Brook作为前置代理则`port=1080`，若使用geph作为前置代理则`port=9909`）： 
 ***
 `Socks5Proxy 127.0.0.1:port`  
 `GeoIPFile .\Data\geoip`  
 `GeoIPv6File .\Data\geoip6`  
 `ExcludeNodes {cn},{hk},{mo},{kp},{ir},{sy},{pk},{cu},{vn},{ru},{by}`
 *** 
-若使用Brook作为前置代理则`port=1080`，若使用geph作为前置代理则`port=9909`  
 ④ 运行Brook或geph。  
 ④ 删除原`Data`文件夹。  
 ⑤ 在`Tor`文件夹中新建一个`.bat`文件，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)输入如下代码： 
