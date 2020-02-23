@@ -6,7 +6,7 @@
 - [Tor](#-tor)
 ---
 # ※ 科学上网简介
-基本内容查看维基百科的[突破网络审查](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5)词条。本教程涉及的方法属于[代理服务器](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5#%E4%BB%A3%E7%90%86%E6%9C%8D%E5%8A%A1%E5%99%A8)。其中[Brook](#-brook)一般需要自己搭建服务器，相关教程参见[这个](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)；[geph](#-geph)和[Tor](#-tor)则无需自己搭建服务器。
+基本内容查看维基百科的[突破网络审查](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5)词条。本教程涉及的方法属于[代理服务器](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5#%E4%BB%A3%E7%90%86%E6%9C%8D%E5%8A%A1%E5%99%A8)。其中[Brook](#-brook)一般需要自己搭建服务器，相关教程参见[这个](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)，[geph](#-geph)和[Tor](#-tor)则无需自己搭建服务器。
 # ※ Brook
 ## 1. 介绍
 基本用法参考[官方GitHub](https://github.com/txthinking/brook)，更多内容参考[官方Wiki](https://github.com/txthinking/brook/wiki)。
@@ -39,12 +39,12 @@
 基本用法参考[官网](https://geph.io/zhs/)和[官方GitHub](https://github.com/geph-official/geph2)，更多内容参考[官方Wiki](https://github.com/geph-official/geph2/wiki)。
 ## 2. 下载
 下载页面：**[CLI](https://github.com/geph-official/gephng-binaries/tree/master/build)** **[GUI](https://geph.io/zhs/#download-links)**  
-[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.3.exe)  
-[Windows客户端（GUI）](https://dl.geph.io/desktop-builds/geph-windows-3.4.0-setup.exe)  
-[Android客户端（GUI）](https://dl.geph.io/android-builds/geph-android-3.4.0.apk)  
-[Linux客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-linux-amd64-v0.18.3)
+[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.4.exe)  
+[Windows客户端（GUI）](https://dl.geph.io/desktop-builds/geph-windows-3.4.2-setup.exe)  
+[Android客户端（GUI）](https://dl.geph.io/android-builds/geph-android-3.4.2.apk)  
+[Linux客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-linux-amd64-v0.18.4)
 ## 3. 推荐用法（Windows）
-下载[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.3.exe)，在同目录新建一个`.bat`文件，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入如下代码：  
+下载[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.4.exe)，在同目录新建一个`.bat`文件，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入如下代码：  
 ***
 `@echo off`  
 `.\geph-client-windows-i386.exe geph-client`  
