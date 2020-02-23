@@ -6,7 +6,7 @@
 - [Tor](#-tor)
 ---
 # ※ 科学上网简介
-[突破网络审查](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5)
+基本内容查看维基百科的[突破网络审查](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5)词条。本教程涉及的方法属于[代理服务器](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5#%E4%BB%A3%E7%90%86%E6%9C%8D%E5%8A%A1%E5%99%A8)。其中[Brook](#-brook)一般需要自己搭建服务器，相关教程参见[这个](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)；[geph](#-geph)和[Tor](#-tor)则无需自己搭建服务器。
 # ※ Brook
 ## 1. 介绍
 基本用法参考[官方GitHub](https://github.com/txthinking/brook)，更多内容参考[官方Wiki](https://github.com/txthinking/brook/wiki)。
