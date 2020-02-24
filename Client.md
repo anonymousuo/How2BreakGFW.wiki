@@ -44,10 +44,10 @@
 [Android客户端（GUI）](https://dl.geph.io/android-builds/geph-android-3.4.2.apk)  
 [Linux客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-linux-amd64-v0.18.4)
 ## 3. 推荐用法（Windows）
-下载[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.4.exe)，在同目录新建一个`.bat`文件，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入如下代码：  
+下载[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.4.exe)，在同目录新建一个`.bat`文件，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入如下代码（可以参考[这份文件](https://raw.githubusercontent.com/geph-official/gephgui/master/src/pages/exitList.js)更改服务器）：  
 ***
 `@echo off`  
-`.\geph-client-windows-i386.exe geph-client`  
+`.\geph-client-windows-i386.exe geph-client -exitName jp-tyo-01.exits.geph.io -exitKey 107b64be61eef80a863362b84c7ebc730f81e903697c6e632f2908a62a60163d`  
 ***
 使用时双击运行即可。  
 
