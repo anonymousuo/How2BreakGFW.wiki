@@ -6,10 +6,12 @@
 - [Tor](#-tor)
 ---
 # ※ 科学上网简介
-基本内容查看维基百科的[突破网络审查](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5)词条。本教程涉及的方法属于[代理服务器](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5#%E4%BB%A3%E7%90%86%E6%9C%8D%E5%8A%A1%E5%99%A8)。其中[Brook](#-brook)一般需要自己搭建服务器，相关教程参见[这个](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)，[geph](#-geph)和[Tor](#-tor)则无需自己搭建服务器。
+基本内容查看维基百科的[突破网络审查](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5)词条。本教程涉及的方法属于[代理服务器](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5#%E4%BB%A3%E7%90%86%E6%9C%8D%E5%8A%A1%E5%99%A8)。
 # ※ Brook
 ## 1. 介绍
-基本用法参考[官方GitHub](https://github.com/txthinking/brook)，更多内容参考[官方Wiki](https://github.com/txthinking/brook/wiki)。
+① 速度★★★ 匿名性★  
+② 一般需要自己搭建服务器（参考[这个教程](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)）。  
+③ 基本用法参考[官方GitHub](https://github.com/txthinking/brook)，更多内容参考[官方Wiki](https://github.com/txthinking/brook/wiki)。
 ## 2. 下载
 **[下载页面](https://github.com/txthinking/brook/releases)**  
 [Windows客户端（CLI）](https://github.com/txthinking/brook/releases/download/v20200201/brook_windows_amd64.exe)  
@@ -18,13 +20,12 @@
 [iOS客户端（GUI）](https://apps.apple.com/us/app/brook-a-cross-platform-proxy/id1216002642)（只能用**非中国大陆**账户登录App Store下载）  
 [Linux客户端（CLI）](https://github.com/txthinking/brook/releases/download/v20200201/brook)
 ## 3. 推荐用法（Windows）
-下载[Windows客户端（CLI）](https://github.com/txthinking/brook/releases/download/v20200201/brook_windows_amd64.exe)，在同目录新建一个`.bat`文件，参考[官方说明](https://github.com/txthinking/brook#client)输入如下代码：  
+下载[Windows客户端（CLI）](https://github.com/txthinking/brook/releases/download/v20200201/brook_windows_amd64.exe)，在**同目录**新建一个`.bat`文件，参考[官方说明](https://github.com/txthinking/brook#client)输入如下代码：  
 ***
 `@echo off`  
 `.\brook_windows_amd64.exe client -l 127.0.0.1:1080 -i 127.0.0.1 -s server_address:port -p password`  
 ***
-使用时双击运行即可。  
-
+使用时双击运行`.bat`文件即可。  
 - 为了使科学上网的体验更加，推荐如下使用浏览器插件[SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)：  
 ① Chrome浏览器点击[这个页面](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif)安装，FireFox浏览器点击[这个页面](https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/)安装。  
 ② 安装好浏览器插件后打开插件设置页面，点击左侧栏 **+新建情景模式...**。  
@@ -36,7 +37,9 @@
 ⑧ 点击浏览器插件栏中的插件图标并选择 **auto switch**。
 # ※ geph
 ## 1. 介绍
-基本用法参考[官网](https://geph.io/zhs/)和[官方GitHub](https://github.com/geph-official/geph2)，更多内容参考[官方Wiki](https://github.com/geph-official/geph2/wiki)。
+① 速度★★ 匿名性★★  
+② 一般无需自己搭建服务器；无账号密码可以使用但可能无法配置参数（待验证）；无法设置前置代理，需谨慎使用。  
+③ 基本用法参考[官网](https://geph.io/zhs/)和[官方GitHub](https://github.com/geph-official/geph2)，更多内容参考[官方Wiki](https://github.com/geph-official/geph2/wiki)。
 ## 2. 下载
 下载页面：**[CLI](https://github.com/geph-official/gephng-binaries/tree/master/build)** **[GUI](https://geph.io/zhs/#download-links)**  
 [Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.4.exe)  
@@ -44,17 +47,18 @@
 [Android客户端（GUI）](https://dl.geph.io/android-builds/geph-android-3.4.2.apk)  
 [Linux客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-linux-amd64-v0.18.4)
 ## 3. 推荐用法（Windows）
-下载[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.4.exe)，在同目录新建一个`.bat`文件，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入如下代码（无账号密码可以使用但可能无法配置参数，待验证）：  
+下载[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.4.exe)，在**同目录**新建一个`.bat`文件，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入如下代码：  
 ***
 `@echo off`  
 `.\geph-client-windows-i386.exe`  
 ***
-使用时双击运行即可。  
-
+使用时双击运行`.bat`文件即可。  
 - 程序默认的SOCKS5代理端口是9909，因此在使用SwitchyOmega插件时应修改代理端口为9909。
 # ※ Tor
 ## 1. 介绍
-基本用法参考[官网](https://www.torproject.org/zh-CN/)，更多内容参考[官方手册](https://2019.www.torproject.org/docs/tor-manual.html.en)。
+① 速度★ 匿名性★★★  
+② 一般无需自己搭建服务器；需要设置前置代理增加匿名性，在虚拟机或沙盒中使用增加安全性。  
+③ 基本用法参考[官网](https://www.torproject.org/zh-CN/)，更多内容参考[官方手册](https://2019.www.torproject.org/docs/tor-manual.html.en)。
 ## 2. 下载
 下载页面：**[CLI](https://www.torproject.org/zh-CN/download/tor/)** **[GUI](https://www.torproject.org/zh-CN/download/languages/)**  
 [Windows客户端（CLI）](https://www.torproject.org/dist/torbrowser/9.0.5/tor-win32-0.4.2.6.zip)  
@@ -78,4 +82,4 @@
 `@echo off`  
 `.\tor.exe -f .\Data\torrc --DataDirectory .\Data`  
 ***
-使用时先运行Brook或geph再双击运行该`bat`文件即可。
+使用时先运行Brook或geph再双击运行`.bat`文件文件即可。
