@@ -18,7 +18,7 @@
 ***
 `wget -N --no-check-certificate https://github.com/txthinking/brook/releases/download/vxxx/brook && chmod +x brook && nohup./brook server -l :port -p password &`
 ***
-或安装[ToyoDAdoubi的一键脚本](https://github.com/ToyoDAdoubi/doubi#brooksh)：
+或安装ToyoDAdoubi的[一键脚本](https://github.com/ToyoDAdoubi/doubi#brooksh)：
 ***
 `wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/doubi/master/brook.sh && chmod +x brook.sh && bash brook.sh`
 ***
