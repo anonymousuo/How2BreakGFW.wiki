@@ -1,4 +1,4 @@
-*在Debian服务器安装Brook*
+*在Linux服务器安装Brook*
 # 1. 更改SSH端口
 ① 运行命令`vi /etc/ssh/sshd_config`  
 ② 将`Port 22`改成`Port XXX`（关于vi编辑器的使用方法可以参考[这个页面](https://www.ibm.com/developerworks/cn/linux/l-lpic1-v3-103-8/)）  
