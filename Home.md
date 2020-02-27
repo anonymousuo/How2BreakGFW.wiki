@@ -1,1 +1,3 @@
-本Wiki由两部分组成：[客户端](https://github.com/anonymousuo/How2BreakGFW/wiki/Client)和[服务器端](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)。
+# Home
+- [Client](https://github.com/anonymousuo/How2BreakGFW/wiki/Client)：Brook和geph客户端使用教程
+- [Server](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)：在Debian服务器安装Brook
