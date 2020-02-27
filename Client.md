@@ -1,17 +1,12 @@
-*本教程旨在使科研学习等合法活动更加便捷，禁止非法使用！*
+*Brook和geph客户端使用教程*
 # 目录
-- [科学上网简介](#-%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E7%AE%80%E4%BB%8B)
 - [Brook](#-brook)
 - [geph](#-geph)
-- [Tor](#-tor)
 ---
-# ※ 科学上网简介
-基本内容查看维基百科的[突破网络审查](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5)词条。本教程涉及的方法属于[代理服务器](https://zh.wikipedia.org/zh-cn/%E7%AA%81%E7%A0%B4%E7%BD%91%E7%BB%9C%E5%AE%A1%E6%9F%A5#%E4%BB%A3%E7%90%86%E6%9C%8D%E5%8A%A1%E5%99%A8)。
 # ※ Brook
 ## 1. 介绍
-① 速度★★★ 匿名性★  
-② 一般需要自己搭建服务器（参考[这个教程](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)）。  
-③ 基本用法参考[官方GitHub](https://github.com/txthinking/brook)，更多内容参考[官方Wiki](https://github.com/txthinking/brook/wiki)。
+- 一般需要自己搭建服务器（参考[这个教程](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)）。  
+- 基本用法参考[官方GitHub](https://github.com/txthinking/brook)，更多内容参考[官方Wiki](https://github.com/txthinking/brook/wiki)。
 ## 2. 下载
 **[下载页面](https://github.com/txthinking/brook/releases)**  
 [Windows客户端（CLI）](https://github.com/txthinking/brook/releases/download/v20200201/brook_windows_amd64.exe)  
@@ -36,10 +31,9 @@
 ⑦ 点击左侧栏 **界面**，并将 **切换选项** 中的 **初始情景模式** 设置为 **auto switch**。  
 ⑧ 点击浏览器插件栏中的插件图标并选择 **auto switch**。
 # ※ geph
-## 1. 介绍
-① 速度★★ 匿名性★★  
-② 一般无需自己搭建服务器；无账号密码可以使用但可能无法配置参数（待验证）；无法设置前置代理，需谨慎使用。  
-③ 基本用法参考[官网](https://geph.io/zhs/)和[官方GitHub](https://github.com/geph-official/geph2)，更多内容参考[官方Wiki](https://github.com/geph-official/geph2/wiki)。
+## 1. 介绍 
+- 一般无需自己搭建服务器；无账号密码可以使用但可能无法配置参数（待验证）；无法设置前置代理，需谨慎使用。  
+- 基本用法参考[官网](https://geph.io/zhs/)和[官方GitHub](https://github.com/geph-official/geph2)，更多内容参考[官方Wiki](https://github.com/geph-official/geph2/wiki)。
 ## 2. 下载
 下载页面：**[CLI](https://github.com/geph-official/gephng-binaries/tree/master/build)** **[GUI](https://geph.io/zhs/#download-links)**  
 [Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.4.exe)  
@@ -54,32 +48,3 @@
 ***
 使用时双击运行`.bat`文件即可。  
 - 程序默认的SOCKS5代理端口是9909，因此在使用SwitchyOmega插件时应修改代理端口为9909。
-# ※ Tor
-## 1. 介绍
-① 速度★ 匿名性★★★  
-② 一般无需自己搭建服务器；需要设置前置代理增加匿名性，在虚拟机或沙盒中使用增加安全性。  
-③ 基本用法参考[官网](https://www.torproject.org/zh-CN/)，更多内容参考[官方手册](https://2019.www.torproject.org/docs/tor-manual.html.en)。
-## 2. 下载
-下载页面：**[CLI](https://www.torproject.org/zh-CN/download/tor/)** **[GUI](https://www.torproject.org/zh-CN/download/languages/)**  
-[Windows客户端（CLI）](https://www.torproject.org/dist/torbrowser/9.0.5/tor-win32-0.4.2.6.zip)  
-[Windows客户端（GUI）](https://www.torproject.org/dist/torbrowser/9.0.5/torbrowser-install-win64-9.0.5_zh-CN.exe)  
-[Android客户端（GUI）](https://www.torproject.org/zh-CN/download/#android)  
-[Linux客户端（GUI）](https://www.torproject.org/dist/torbrowser/9.0.5/tor-browser-linux64-9.0.5_zh-CN.tar.xz)
-## 3. 推荐用法（Windows）
-下载[Windows客户端（CLI）](https://www.torproject.org/dist/torbrowser/9.0.5/tor-win32-0.4.2.6.zip)，解压后如下操作：  
-① 在`Tor`文件夹中新建一个`Data`文件夹。  
-② 把原`Data\Tor`文件夹中的`geoip`和`geoip6`复制到新的`Data`文件夹中。  
-③ 在新`Data`文件夹中新建一个`torrc`文件，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)输入如下代码（若使用Brook作为前置代理则`port=1080`，若使用geph作为前置代理则`port=9909`）： 
-***
-`Socks5Proxy 127.0.0.1:port`  
-`GeoIPFile .\Data\geoip`  
-`GeoIPv6File .\Data\geoip6`  
-`ExcludeNodes {cn},{hk},{mo},{kp},{ir},{sy},{pk},{cu},{vn},{ru},{by}`
-*** 
-④ 删除原`Data`文件夹。  
-⑤ 在`Tor`文件夹中新建一个`.bat`文件，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)输入如下代码： 
-***
-`@echo off`  
-`.\tor.exe -f .\Data\torrc --DataDirectory .\Data`  
-***
-使用时先运行Brook或geph再双击运行`.bat`文件文件即可。
