@@ -32,16 +32,16 @@
 ⑧ 点击浏览器插件栏中的插件图标并选择 **auto switch**。
 # ※ geph
 ## 1. 介绍 
-- 一般无需自己搭建服务器；无账号密码可以使用但可能无法配置参数（待验证）；无法设置前置代理，需谨慎使用。  
+- 一般无需自己搭建服务器；无账号密码可以使用但可能无法配置参数（待验证）。  
 - 基本用法参考[官网](https://geph.io/zhs/)和[官方GitHub](https://github.com/geph-official/geph2)，更多内容参考[官方Wiki](https://github.com/geph-official/geph2/wiki)。
 ## 2. 下载
 下载页面：**[CLI](https://github.com/geph-official/gephng-binaries/tree/master/build)** **[GUI](https://geph.io/zhs/#download-links)**  
-[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.4.exe)  
-[Windows客户端（GUI）](https://dl.geph.io/desktop-builds/geph-windows-3.4.2-setup.exe)  
-[Android客户端（GUI）](https://dl.geph.io/android-builds/geph-android-3.4.2.apk)  
-[Linux客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-linux-amd64-v0.18.4)
+[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.9.exe)  
+[Windows客户端（GUI）](https://dl.geph.io/desktop-builds/geph-windows-3.4.5-setup.exe)  
+[Android客户端（GUI）](https://dl.geph.io/android-builds/geph-android-3.4.5.apk)  
+[Linux客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-linux-amd64-v0.18.9)
 ## 3. 推荐用法（Windows）
-下载[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.4.exe)，在**同目录**新建一个`.bat`文件，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入如下代码：  
+下载[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.9.exe)，在**同目录**新建一个`.bat`文件，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入如下代码：  
 ***
 `@echo off`  
 `.\geph-client-windows-i386.exe`  
