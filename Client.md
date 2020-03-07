@@ -5,7 +5,7 @@
 ---
 # ※ Brook
 ## 1. 介绍
-- 一般需要自己搭建服务器（参考[这个教程](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)）。  
+- 官方没有提供代理服务，所以需要自己搭建代理服务或搜寻免费代理服务。自己搭建代理服务（参考[这个教程](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)），免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)。
 - 基本用法参考[官方GitHub](https://github.com/txthinking/brook)，更多内容参考[官方Wiki](https://github.com/txthinking/brook/wiki)。
 ## 2. 下载
 **[下载页面](https://github.com/txthinking/brook/releases)**  
@@ -15,13 +15,18 @@
 [iOS客户端（GUI）](https://apps.apple.com/us/app/brook-a-cross-platform-proxy/id1216002642)（只能用**非中国大陆**账户登录App Store下载）  
 [Linux客户端（CLI）](https://github.com/txthinking/brook/releases/download/v20200201/brook)
 ## 3. 推荐用法（Windows）
-下载[Windows客户端（CLI）](https://github.com/txthinking/brook/releases/download/v20200201/brook_windows_amd64.exe)，在**同目录**新建一个`.bat`文件，参考[官方说明](https://github.com/txthinking/brook#client)输入如下代码：  
+下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`brook.bat`。自建代理服务时可参考[官方说明](https://github.com/txthinking/brook#client)输入代码：  
 ***
 `@echo off`  
 `.\brook_windows_amd64.exe client -l 127.0.0.1:1080 -i 127.0.0.1 -s server_address:port -p password`  
 ***
-使用时双击运行`.bat`文件即可。  
-- 为了使科学上网的体验更加，推荐如下使用浏览器插件[SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)：  
+使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)时输入代码：  
+***
+`@echo off`  
+`.\brook_windows_amd64.exe wsclient -l 127.0.0.1:1080 -i 127.0.0.1 -s wss://www.free4444.xyz:443 -p dongtaiwang.com`  
+***
+使用时双击运行`brook.bat`。  
+- 为了使科学上网的体验更加方便，推荐如下使用浏览器插件[SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)：  
 ① Chrome浏览器点击[这个页面](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif)安装，FireFox浏览器点击[这个页面](https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/)安装。  
 ② 安装好浏览器插件后打开插件设置页面，点击左侧栏 **+新建情景模式...**。  
 ③ 在弹出的框中设置情景模式名称为 **brook**（名称随意）并选择情景模式的类型为 **代理服务器**。  
@@ -32,7 +37,7 @@
 ⑧ 点击浏览器插件栏中的插件图标并选择 **auto switch**。
 # ※ geph
 ## 1. 介绍 
-- 一般无需自己搭建服务器；无账号密码可以使用但可能无法配置参数（待验证）。  
+- 官方提供代理服务，无账号密码可以使用但可能无法配置参数（待验证）。  
 - 基本用法参考[官网](https://geph.io/zhs/)和[官方GitHub](https://github.com/geph-official/geph2)，更多内容参考[官方Wiki](https://github.com/geph-official/geph2/wiki)。
 ## 2. 下载
 下载页面：**[CLI](https://github.com/geph-official/gephng-binaries/tree/master/build)** **[GUI](https://geph.io/zhs/#download-links)**  
@@ -41,10 +46,10 @@
 [Android客户端（GUI）](https://dl.geph.io/android-builds/geph-android-3.4.5.apk)  
 [Linux客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-linux-amd64-v0.18.9)
 ## 3. 推荐用法（Windows）
-下载[Windows客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-windows-i386-v0.18.9.exe)，在**同目录**新建一个`.bat`文件，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入如下代码：  
+下载Windows客户端（CLI），在**同目录**新建一个`.bat`文件，如`geph.bat`，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入代码：  
 ***
 `@echo off`  
 `.\geph-client-windows-i386.exe`  
 ***
-使用时双击运行`.bat`文件即可。  
+使用时双击运行`geph.bat`。  
 - 程序默认的SOCKS5代理端口是9909，因此在使用SwitchyOmega插件时应修改代理端口为9909。
