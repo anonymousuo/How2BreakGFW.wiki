@@ -1,6 +1,7 @@
 *梯子筛选标准：稳定+傻瓜+绿色+尽可能免费*
 # 目录
 - [Brook](#-brook)
+- [Lightsocks](#-lightsocks)
 - [geph](#-geph)
 ---
 # ※ Brook
@@ -35,8 +36,19 @@
 ⑥ 点击 **+添加规则列表**，并设置**auto switch**自动切换模式。在 **(按照规则列表匹配请求)** 选择 **proxy**，在 **默认情景模式** 选择 **直接连接**，在 **规则列表网址** 中填入`https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt`。    
 ⑦ 点击左侧栏 **界面**，并将 **切换选项** 中的 **初始情景模式** 设置为 **auto switch**。  
 ⑧ 点击浏览器插件栏中的插件图标并选择 **auto switch**。
+# ※ Lightsocks
+## 1. 介绍
+- 官方没有提供代理服务，所以需要自己搭建代理服务或搜寻免费代理服务。免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/lightsocks2/config.ini)。
+- 基本用法参考[官方GitHub](https://github.com/gwuhaolin/lightsocks)。
+## 2. 下载
+**[下载页面](https://github.com/gwuhaolin/lightsocks/releases)**  
+[Windows客户端（CLI）](https://github.com/gwuhaolin/lightsocks/releases/download/1.0.14/lightsocks_1.0.14_windows_amd64.tar.gz)  
+[Linux客户端（CLI）](https://github.com/gwuhaolin/lightsocks/releases/download/1.0.14/lightsocks_1.0.14_linux_amd64.tar.gz)
+## 3. 推荐用法（Windows）
+下载Windows客户端（CLI）并解压缩。
+
 # ※ geph
-## 1. 介绍 
+## 1. 介绍
 - 官方提供代理服务，无账号密码可以使用但可能无法配置参数（待验证）。  
 - 基本用法参考[官网](https://geph.io/zhs/)和[官方GitHub](https://github.com/geph-official/geph2)，更多内容参考[官方Wiki](https://github.com/geph-official/geph2/wiki)。
 ## 2. 下载
