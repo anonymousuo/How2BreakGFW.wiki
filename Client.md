@@ -1,8 +1,8 @@
 *梯子筛选标准：稳定+傻瓜+绿色+尽可能免费*
 # 目录
 - [Brook](#-brook)
-- [Lightsocks](#-lightsocks)
 - [geph](#-geph)
+- [Lightsocks](#-lightsocks)
 ---
 # ※ Brook
 ## 1. 介绍
@@ -36,17 +36,6 @@
 ⑥ 点击 **+添加规则列表**，并设置**auto switch**自动切换模式。在 **(按照规则列表匹配请求)** 选择 **proxy**，在 **默认情景模式** 选择 **直接连接**，在 **规则列表网址** 中填入`https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt`。    
 ⑦ 点击左侧栏 **界面**，并将 **切换选项** 中的 **初始情景模式** 设置为 **auto switch**。  
 ⑧ 点击浏览器插件栏中的插件图标并选择 **auto switch**。
-# ※ Lightsocks
-## 1. 介绍
-- 官方没有提供代理服务，所以需要自己搭建代理服务或搜寻免费代理服务。免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/lightsocks2/config.ini)。
-- 基本用法参考[官方GitHub](https://github.com/gwuhaolin/lightsocks)。
-## 2. 下载
-**[下载页面](https://github.com/gwuhaolin/lightsocks/releases)**  
-[Windows客户端（CLI）](https://github.com/gwuhaolin/lightsocks/releases/download/1.0.14/lightsocks_1.0.14_windows_amd64.tar.gz)  
-[Linux客户端（CLI）](https://github.com/gwuhaolin/lightsocks/releases/download/1.0.14/lightsocks_1.0.14_linux_amd64.tar.gz)
-## 3. 推荐用法（Windows）
-下载Windows客户端（CLI）并解压缩。
-
 # ※ geph
 ## 1. 介绍
 - 官方提供代理服务，无账号密码可以使用但可能无法配置参数（待验证）。  
@@ -58,10 +47,42 @@
 [Android客户端（GUI）](https://dl.geph.io/android-builds/geph-android-3.4.5.apk)  
 [Linux客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-linux-amd64-v0.18.9)
 ## 3. 推荐用法（Windows）
-下载Windows客户端（CLI），在**同目录**新建一个`.bat`文件，如`geph.bat`，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入代码：  
+下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`geph.bat`，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入代码：  
 ***
 `@echo off`  
 `.\geph-client-windows-i386.exe`  
 ***
 使用时双击运行`geph.bat`。  
 - 程序默认的SOCKS5代理端口是9909，因此在使用SwitchyOmega插件时应修改代理端口为9909。
+# ※ Lightsocks
+## 1. 介绍
+- 官方没有提供代理服务，所以需要自己搭建代理服务或搜寻免费代理服务。免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/lightsocks2/config.ini)。
+- 基本用法参考[官方GitHub](https://github.com/gwuhaolin/lightsocks)。
+## 2. 下载
+**[下载页面](https://github.com/gwuhaolin/lightsocks/releases)**  
+[Windows客户端（CLI）](https://github.com/gwuhaolin/lightsocks/releases/download/1.0.14/lightsocks_1.0.14_windows_amd64.tar.gz)  
+[Linux客户端（CLI）](https://github.com/gwuhaolin/lightsocks/releases/download/1.0.14/lightsocks_1.0.14_linux_amd64.tar.gz)
+## 3. 推荐用法（Windows）
+下载Windows客户端（CLI）并解压缩。在**同路径**新建一个`.bat`文件，如`lightsocks.bat`，参考[官方说明](https://github.com/gwuhaolin/lightsocks#%E5%90%AF%E5%8A%A8-lightsocks-local)输入代码：  
+***
+`@echo off`  
+`.\lightsocks-local.exe`
+***
+双击运行`lightsocks.bat`后会闪退。此时生成了一份配置文件`\Users\username\.lightsocks.json`，内容如下所示：  
+***
+`{`  
+`"listen": ":7448",`  
+`"remote": "",`  
+`"password": ""`  
+`}`
+***
+使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/lightsocks2/config.ini)时将该文件改成：  
+***
+`{`  
+`"listen": "127.0.0.1:7448",`  
+`"remote": "67.21.94.231:909",`  
+`"password": "GbYoM6menZCnLod3geHy9uQaFlNm+64tJazV4O+I9c+hpCym3VrxE5UD+SfpH2A+7MDoD8KzavQ0ymHSUkXik7qZVf9eRlCJKbVUhisKmzf8kRFn5bSiZFZDFYx6RH6fe04dBJc1cUI4nBfH45qNvBRKfQcYls2vjtcxR1jL2NA7QQ7eu8xJQHRuPEjIw/Mw03ICXYBrf4rG/nA2HE/96iGqDfqC2wu+Blc6Y00yedp1i3jm7ZjWCcUiyblLALIIYgWobKPc5wythdSgb7DwsT89xM4jUXa47mhZ+HNcEMEmGypl2Xy3EutthNEeXwFpJJLfIKVMW6svOb2/j4OU9w=="`  
+`}`
+***
+使用时双击运行`lightsocks.bat`。  
+- 程序默认的SOCKS5代理端口是7448，因此在使用SwitchyOmega插件时应修改代理端口为7448。
