@@ -58,6 +58,7 @@
 ## 1. 介绍
 - 官方没有提供代理服务，所以需要自己搭建代理服务或搜寻免费代理服务。免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/lightsocks2/config.ini)。
 - 基本用法参考[官方GitHub](https://github.com/gwuhaolin/lightsocks)。
+- Lightsocks的原理参考[这个](https://github.com/gwuhaolin/blog/issues/12)，有[网友](https://github.com/gwuhaolin/blog/issues/12#issuecomment-354531397)指出“这种加密（简易替换加密）很容易收到统计学方法的攻击”，因此不推荐自己搭建代理服务。
 ## 2. 下载
 **[下载页面](https://github.com/gwuhaolin/lightsocks/releases)**  
 [Windows客户端（CLI）](https://github.com/gwuhaolin/lightsocks/releases/download/1.0.14/lightsocks_1.0.14_windows_amd64.tar.gz)  
