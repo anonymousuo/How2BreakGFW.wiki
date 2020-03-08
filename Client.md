@@ -64,7 +64,7 @@
 [Windows客户端（CLI）](https://github.com/gwuhaolin/lightsocks/releases/download/1.0.14/lightsocks_1.0.14_windows_amd64.tar.gz)  
 [Linux客户端（CLI）](https://github.com/gwuhaolin/lightsocks/releases/download/1.0.14/lightsocks_1.0.14_linux_amd64.tar.gz)
 ## 3. 推荐用法（Windows）
-下载Windows客户端（CLI）并解压缩。在**同路径**新建一个`.bat`文件，如`lightsocks.bat`，参考[官方说明](https://github.com/gwuhaolin/lightsocks#%E5%90%AF%E5%8A%A8-lightsocks-local)输入代码：  
+下载Windows客户端（CLI）并解压缩，我们只需要`lightsocks-local.exe`。在**同路径**新建一个`.bat`文件，如`lightsocks.bat`，参考[官方说明](https://github.com/gwuhaolin/lightsocks#%E5%90%AF%E5%8A%A8-lightsocks-local)输入代码：  
 ***
 `@echo off`  
 `.\lightsocks-local.exe`
