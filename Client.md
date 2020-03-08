@@ -3,6 +3,7 @@
 - [Brook](#-brook)
 - [geph](#-geph)
 - [Lightsocks](#-lightsocks)
+- [Daze](#-daze)
 ---
 # ※ Brook
 ## 1. 介绍
@@ -76,3 +77,19 @@
 ***
 使用时双击运行`lightsocks-local.exe`。  
 - 程序默认的SOCKS5代理端口是7448，因此在使用SwitchyOmega插件时应修改代理端口为7448。
+# ※ Daze
+## 1. 介绍
+- 官方没有提供代理服务。免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/DAZE/daze.bat)。
+- 基本用法参考[官方GitHub](https://github.com/mohanson/daze/blob/master/README_CN.md)。
+## 2. 下载
+**[下载页面](https://github.com/mohanson/daze/releases)**  
+[Windows客户端（CLI）](https://github.com/mohanson/daze/releases/download/v1.13/daze_windows_amd64.exe)  
+[Linux客户端（CLI）](https://github.com/mohanson/daze/releases/download/v1.13/daze_linux_amd64)
+## 3. 推荐用法（Windows）
+下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`daze.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/DAZE/daze.bat)时输入代码：  
+***
+`@echo off`  
+`.\daze_windows_amd64.exe client -s 216.244.76.220:443 -k dongtaiwang.com -l 127.0.0.1:3080 -dns 1.1.1.1:53`
+***
+使用时双击运行`daze.bat`。  
+- 程序默认的SOCKS5代理端口是3080，因此在使用SwitchyOmega插件时应修改代理端口为3080。
