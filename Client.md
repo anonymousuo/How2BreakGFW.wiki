@@ -47,12 +47,7 @@
 [Android客户端（GUI）](https://dl.geph.io/android-builds/geph-android-3.4.5.apk)  
 [Linux客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-linux-amd64-v0.18.9)
 ## 3. 推荐用法（Windows）
-下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`geph.bat`，参考[官方说明](https://github.com/geph-official/geph2/wiki/Advanced-usage#using-geph-client-on-the-official-network)输入代码：  
-***
-`@echo off`  
-`.\geph-client-windows-i386.exe`  
-***
-使用时双击运行`geph.bat`。  
+下载Windows客户端（CLI），使用时双击运行。  
 - 程序默认的SOCKS5代理端口是9909，因此在使用SwitchyOmega插件时应修改代理端口为9909。
 # ※ Lightsocks
 ## 1. 介绍
