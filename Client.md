@@ -64,12 +64,7 @@
 [Windows客户端（CLI）](https://github.com/gwuhaolin/lightsocks/releases/download/1.0.14/lightsocks_1.0.14_windows_amd64.tar.gz)  
 [Linux客户端（CLI）](https://github.com/gwuhaolin/lightsocks/releases/download/1.0.14/lightsocks_1.0.14_linux_amd64.tar.gz)
 ## 3. 推荐用法（Windows）
-下载Windows客户端（CLI）并解压缩，我们只需要`lightsocks-local.exe`。在**同路径**新建一个`.bat`文件，如`lightsocks.bat`，参考[官方说明](https://github.com/gwuhaolin/lightsocks#%E5%90%AF%E5%8A%A8-lightsocks-local)输入代码：  
-***
-`@echo off`  
-`.\lightsocks-local.exe`
-***
-双击运行`lightsocks.bat`后会闪退。此时生成了一份配置文件`\Users\username\.lightsocks.json`，内容如下所示：  
+下载Windows客户端（CLI）并解压缩，我们只需要`lightsocks-local.exe`。双击`lightsocks-local.exe`后会闪退。此时生成了一份配置文件`\Users\username\.lightsocks.json`，内容如下所示：  
 ***
 `{`  
 `"listen": ":7448",`  
@@ -85,5 +80,5 @@
 `"password": "GbYoM6menZCnLod3geHy9uQaFlNm+64tJazV4O+I9c+hpCym3VrxE5UD+SfpH2A+7MDoD8KzavQ0ymHSUkXik7qZVf9eRlCJKbVUhisKmzf8kRFn5bSiZFZDFYx6RH6fe04dBJc1cUI4nBfH45qNvBRKfQcYls2vjtcxR1jL2NA7QQ7eu8xJQHRuPEjIw/Mw03ICXYBrf4rG/nA2HE/96iGqDfqC2wu+Blc6Y00yedp1i3jm7ZjWCcUiyblLALIIYgWobKPc5wythdSgb7DwsT89xM4jUXa47mhZ+HNcEMEmGypl2Xy3EutthNEeXwFpJJLfIKVMW6svOb2/j4OU9w=="`  
 `}`
 ***
-使用时双击运行`lightsocks.bat`。  
+使用时双击运行`lightsocks-local.exe`。  
 - 程序默认的SOCKS5代理端口是7448，因此在使用SwitchyOmega插件时应修改代理端口为7448。
