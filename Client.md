@@ -29,15 +29,8 @@
 `.\brook_windows_amd64.exe wsclient -l 127.0.0.1:1080 -i 127.0.0.1 -s wss://www.free4444.xyz:443 -p dongtaiwang.com`  
 ***
 使用时双击运行`brook.bat`。  
-- 为了使科学上网的体验更加方便，推荐如下使用浏览器插件[SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)：  
-① Chrome浏览器点击[这个页面](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif)安装，FireFox浏览器点击[这个页面](https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/)安装。  
-② 安装好浏览器插件后打开插件设置页面，点击左侧栏 **+新建情景模式...**。  
-③ 在弹出的框中设置情景模式名称为 **brook**（名称随意）并选择情景模式的类型为 **代理服务器**。  
-④ 设置"brook"情景模式，代理协议：SOCKS5，代理服务器：127.0.0.1，代理端口：1080。  
-⑤ 点击左侧栏 **+新建情景模式...**，在弹出的框中设置情景模式名称为 **auto switch**（名称随意）并选择情景模式的类型为 **自动切换模式**。  
-⑥ 点击 **+添加规则列表**，并设置**auto switch**自动切换模式。在 **(按照规则列表匹配请求)** 选择 **proxy**，在 **默认情景模式** 选择 **直接连接**，在 **规则列表网址** 中填入`https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt`。    
-⑦ 点击左侧栏 **界面**，并将 **切换选项** 中的 **初始情景模式** 设置为 **auto switch**。  
-⑧ 点击浏览器插件栏中的插件图标并选择 **auto switch**。
+- 上网软件的SOCKS5代理端口应与Brook的本地监听端口一致，如推荐用法中端口应为1080。  
+- 为了使科学上网的体验更加方便，推荐使用浏览器插件[SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)。Chrome浏览器点击[这个页面](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif?hl=zh-CN)安装，FireFox浏览器点击[这个页面](https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/)安装。  
 # ※ geph
 ## 1. 介绍
 - 官方提供代理服务，无账号密码可以使用但可能无法配置参数（待验证）。  
@@ -50,7 +43,7 @@
 [Linux客户端（CLI）](https://github.com/geph-official/gephng-binaries/raw/master/build/geph-client-linux-amd64-v0.18.9)
 ## 3. 推荐用法（Windows）
 下载Windows客户端（CLI），使用时双击运行。  
-- 程序默认的SOCKS5代理端口是9909，因此在使用SwitchyOmega插件时应修改代理端口为9909。
+- 上网软件的SOCKS5代理端口应与ghph的本地监听端口一致，如推荐用法中端口应为9909。
 # ※ Lightsocks
 ## 1. 介绍
 - 官方没有提供代理服务。Lightsocks的原理参考[这个](https://github.com/gwuhaolin/blog/issues/12)，有[网友](https://github.com/gwuhaolin/blog/issues/12#issuecomment-354531397)指出“这种加密（简易替换加密）很容易收到统计学方法的攻击”，因此不推荐自己搭建代理服务。免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/lightsocks2/config.ini)。
@@ -77,7 +70,7 @@
 `}`
 ***
 使用时双击运行`lightsocks-local.exe`。  
-- 免费代理服务的SOCKS5代理端口是7448，因此在使用SwitchyOmega插件时应修改代理端口为7448。
+- 上网软件的SOCKS5代理端口应与Lightsocks的本地监听端口一致，如推荐用法中端口应为7448。
 # ※ Daze
 ## 1. 介绍
 - 官方没有提供代理服务。免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/DAZE/daze.bat)。
@@ -93,7 +86,7 @@
 `.\daze_windows_amd64.exe client -s 216.244.76.220:443 -k dongtaiwang.com -l 127.0.0.1:3080 -dns 1.1.1.1:53`
 ***
 使用时双击运行`daze.bat`。  
-- 免费代理服务的SOCKS5代理端口是3080，因此在使用SwitchyOmega插件时应修改代理端口为3080。
+- 上网软件的SOCKS5代理端口应与Daze的本地监听端口一致，如推荐用法中端口应为3080。
 # ※ goflyway
 ## 1. 介绍
 - 官方没有提供代理服务。免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/goflyway/goflyway.bat)。
@@ -109,4 +102,4 @@
 `.\goflyway.exe -l="127.0.0.1:8100" -up="cf://tr1.free99999.com:8880" -k="dongtaiwang.com"`
 ***
 使用时双击运行`goflyway.bat`。  
-- 免费代理服务的SOCKS5代理端口是8100，因此在使用SwitchyOmega插件时应修改代理端口为8100。
+- 上网软件的SOCKS5代理端口应与goflyway的本地监听端口一致，如推荐用法中端口应为8100。
