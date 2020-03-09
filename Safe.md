@@ -43,7 +43,7 @@
 - 参考[这个教程](https://github.com/anonymousuo/How2BreakGFW/wiki/Client)中多种代理服务的使用方法。
 - 使用Firefox ESR时Tor的配置和运行参考如下操作：   
 **①** 下载Tor的Windows 专家套件并解压，得到2个文件夹，分别是`Data`和`Tor`。  
-**②** 在`Tor`文件夹的父路径新建一个`.bat`文件，比如`setup.bat`，输入如下代码并双击运行：  
+**②** 在`Data`和`Tor`文件夹的同路径新建一个`.bat`文件，比如`setup.bat`，输入如下代码并双击运行：  
 `@echo off`  
 `md .\Tor\Data`  
 `move .\Data\Tor\geoip .\Tor\Data`  
