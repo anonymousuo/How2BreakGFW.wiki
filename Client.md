@@ -8,7 +8,7 @@
 ---
 # ※ Brook
 ## 1. 介绍
-- 官方没有提供代理服务。自己搭建代理服务（参考[这个教程](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)），免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)。
+- 官方没有提供代理服务。自己搭建代理服务参考[这个教程](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)，免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)。
 - 基本用法参考[官方GitHub](https://github.com/txthinking/brook)，更多内容参考[官方Wiki](https://github.com/txthinking/brook/wiki)。
 ## 2. 下载
 **[下载页面](https://github.com/txthinking/brook/releases)**  
@@ -77,7 +77,7 @@
 `}`
 ***
 使用时双击运行`lightsocks-local.exe`。  
-- 程序默认的SOCKS5代理端口是7448，因此在使用SwitchyOmega插件时应修改代理端口为7448。
+- 免费代理服务的SOCKS5代理端口是7448，因此在使用SwitchyOmega插件时应修改代理端口为7448。
 # ※ Daze
 ## 1. 介绍
 - 官方没有提供代理服务。免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/DAZE/daze.bat)。
@@ -93,7 +93,7 @@
 `.\daze_windows_amd64.exe client -s 216.244.76.220:443 -k dongtaiwang.com -l 127.0.0.1:3080 -dns 1.1.1.1:53`
 ***
 使用时双击运行`daze.bat`。  
-- 程序默认的SOCKS5代理端口是3080，因此在使用SwitchyOmega插件时应修改代理端口为3080。
+- 免费代理服务的SOCKS5代理端口是3080，因此在使用SwitchyOmega插件时应修改代理端口为3080。
 # ※ goflyway
 ## 1. 介绍
 - 官方没有提供代理服务。免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/goflyway/goflyway.bat)。
@@ -109,4 +109,4 @@
 `.\goflyway.exe -l="127.0.0.1:8100" -up="cf://tr1.free99999.com:8880" -k="dongtaiwang.com"`
 ***
 使用时双击运行`goflyway.bat`。  
-- 程序默认的SOCKS5代理端口是8100，因此在使用SwitchyOmega插件时应修改代理端口为8100。
+- 免费代理服务的SOCKS5代理端口是8100，因此在使用SwitchyOmega插件时应修改代理端口为8100。
