@@ -26,10 +26,10 @@
 使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)时输入代码：  
 ***
 `@echo off`  
-`.\brook_windows_amd64.exe wsclient -l 127.0.0.1:1080 -i 127.0.0.1 -s wss://www.free4444.xyz:443 -p dongtaiwang.com`  
+`.\brook_windows_amd64.exe wsclient -l 127.0.0.1:2080 -i 127.0.0.1 -s wss://www.free4444.xyz:443 -p dongtaiwang.com`  
 ***
 使用时双击运行`brook.bat`。  
-- 上网软件的SOCKS5代理端口应与Brook的本地监听端口一致，如推荐用法中端口应为1080。  
+- 上网软件的SOCKS5代理端口应与Brook的本地监听端口一致，如推荐用法中端口应为2080。  
 - 为了使科学上网的体验更加方便，推荐使用浏览器插件[SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)。Chrome浏览器点击[这个页面](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif?hl=zh-CN)安装，FireFox浏览器点击[这个页面](https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/)安装。  
 # ※ geph
 ## 1. 介绍
@@ -65,8 +65,8 @@
 ***
 `{`  
 `"listen": "127.0.0.1:7448",`  
-`"remote": "67.21.94.231:909",`  
-`"password": "GbYoM6menZCnLod3geHy9uQaFlNm+64tJazV4O+I9c+hpCym3VrxE5UD+SfpH2A+7MDoD8KzavQ0ymHSUkXik7qZVf9eRlCJKbVUhisKmzf8kRFn5bSiZFZDFYx6RH6fe04dBJc1cUI4nBfH45qNvBRKfQcYls2vjtcxR1jL2NA7QQ7eu8xJQHRuPEjIw/Mw03ICXYBrf4rG/nA2HE/96iGqDfqC2wu+Blc6Y00yedp1i3jm7ZjWCcUiyblLALIIYgWobKPc5wythdSgb7DwsT89xM4jUXa47mhZ+HNcEMEmGypl2Xy3EutthNEeXwFpJJLfIKVMW6svOb2/j4OU9w=="`  
+`"remote": "67.21.94.231:12345",`  
+`"password": "WrcAn6RcHBDmFQirYR7Z0zGs3pMif9Bb6b2x40k2cSkXZk4Pj5vOmvluUVmhpuG2wyxM6lISV4mdkVh9U40UJoVelMgRH3OVeDvrX4ZGtLl7fOhVQDIu7GJL1aMMNKpy/jPfBdaEpcWiAS1Nks+OdOULvhk1E6jzXScbQ91w/AezPca7zT7gyYe4VINniNSYguKcvCv6HSHR8oAKKEHEivtsYO1r9Rh1qeeZBDglPPFlrsE/b+QD0qCB9LU3R3nuui9kQtd+bfYgSIy/+EUkDe+WIxZpSsJPwFatl/cOdyr9OcdqejCyBspQp2h22LACCczc2zrwY//anotEkBrLrw=="`  
 `}`
 ***
 使用时双击运行`lightsocks-local.exe`。  
@@ -83,7 +83,7 @@
 下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`daze.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/DAZE/daze.bat)时输入代码：  
 ***
 `@echo off`  
-`.\daze_windows_amd64.exe client -s 216.244.76.220:443 -k dongtaiwang.com -l 127.0.0.1:3080 -dns 1.1.1.1:53`
+`.\daze_windows_amd64.exe client -s 216.244.76.220:12345 -k dongtaiwang.com -l 127.0.0.1:3080 -dns 1.1.1.1:53`
 ***
 使用时双击运行`daze.bat`。  
 - 上网软件的SOCKS5代理端口应与Daze的本地监听端口一致，如推荐用法中端口应为3080。
