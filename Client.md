@@ -29,7 +29,7 @@
 `.\brook_windows_amd64.exe wsclient -l 127.0.0.1:2080 -i 127.0.0.1 -s wss://www.free4444.xyz:443 -p dongtaiwang.com`  
 ***
 使用时双击运行`brook.bat`。  
-- 上网软件的SOCKS5代理端口应与Brook的本地监听端口一致，如推荐用法中端口应为2080。  
+- 上网软件的SOCKS5代理端口应与Brook的本地监听端口一致，如免费代理服务中端口应为2080。  
 - 为了使科学上网的体验更加方便，推荐使用浏览器插件[SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)。Chrome浏览器点击[这个页面](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif?hl=zh-CN)安装，FireFox浏览器点击[这个页面](https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/)安装。  
 # ※ geph
 ## 1. 介绍
@@ -70,7 +70,7 @@
 `}`
 ***
 使用时双击运行`lightsocks-local.exe`。  
-- 上网软件的SOCKS5代理端口应与Lightsocks的本地监听端口一致，如推荐用法中端口应为7448。
+- 上网软件的SOCKS5代理端口应与Lightsocks的本地监听端口一致，如免费代理服务中端口应为7448。
 # ※ Daze
 ## 1. 介绍
 - 官方没有提供代理服务。免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/DAZE/daze.bat)。
@@ -86,7 +86,7 @@
 `.\daze_windows_amd64.exe client -s 216.244.76.220:12345 -k dongtaiwang.com -l 127.0.0.1:3080 -dns 1.1.1.1:53`
 ***
 使用时双击运行`daze.bat`。  
-- 上网软件的SOCKS5代理端口应与Daze的本地监听端口一致，如推荐用法中端口应为3080。
+- 上网软件的SOCKS5代理端口应与Daze的本地监听端口一致，如免费代理服务中端口应为3080。
 # ※ goflyway
 ## 1. 介绍
 - 官方没有提供代理服务。免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/goflyway/goflyway.bat)。
@@ -102,4 +102,4 @@
 `.\goflyway.exe -l="127.0.0.1:8100" -up="cf://tr1.free99999.com:8880" -k="dongtaiwang.com"`
 ***
 使用时双击运行`goflyway.bat`。  
-- 上网软件的SOCKS5代理端口应与goflyway的本地监听端口一致，如推荐用法中端口应为8100。
+- 上网软件的SOCKS5代理端口应与goflyway的本地监听端口一致，如免费代理服务中端口应为8100。
