@@ -13,16 +13,16 @@
 ## 2. 下载
 [下载页面](https://github.com/txthinking/brook/releases)
 ## 3. 推荐用法（Windows）
-下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`brook.bat`。自建代理服务时可参考[官方说明](https://github.com/txthinking/brook#client)输入代码：  
-***
-`@echo off`  
-`.\brook_windows_amd64.exe client -l 127.0.0.1:1080 -i 127.0.0.1 -s server_address:port -p password`  
-***
-使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)时输入代码：  
-***
-`@echo off`  
-`.\brook_windows_amd64.exe wsclient -l 127.0.0.1:2080 -i 127.0.0.1 -s wss://www.free4444.xyz:443 -p dongtaiwang.com`  
-***
+下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`brook.bat`。自建代理服务时可参考[官方说明](https://github.com/txthinking/brook#client)输入代码：
+```
+@echo off
+.\brook_windows_amd64.exe client -l 127.0.0.1:1080 -i 127.0.0.1 -s server_address:port -p password
+```
+使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)时输入代码：
+```
+@echo off
+.\brook_windows_amd64.exe wsclient -l 127.0.0.1:2080 -i 127.0.0.1 -s wss://www.free4444.xyz:443 -p dongtaiwang.com
+```
 使用时双击运行`brook.bat`。  
 - 上网软件的SOCKS5代理端口应与Brook的本地监听端口一致，如免费代理服务中端口应为2080。  
 - 为了使科学上网的体验更加方便，推荐使用浏览器插件[SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)。Chrome浏览器点击[这个页面](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif?hl=zh-CN)安装，FireFox浏览器点击[这个页面](https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/)安装。  
@@ -42,22 +42,22 @@
 ## 2. 下载
 [下载页面](https://github.com/gwuhaolin/lightsocks/releases)
 ## 3. 推荐用法（Windows）
-下载Windows客户端（CLI）并解压缩，我们只需要`lightsocks-local.exe`。双击`lightsocks-local.exe`后会闪退。此时生成了一份配置文件`\Users\username\.lightsocks.json`，内容如下所示：  
-***
-`{`  
-`"listen": ":7448",`  
-`"remote": "",`  
-`"password": ""`  
-`}`
-***
-使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/lightsocks2/config.ini)时将该文件改成：  
-***
-`{`  
-`"listen": "127.0.0.1:7448",`  
-`"remote": "67.21.94.231:12345",`  
-`"password": "WrcAn6RcHBDmFQirYR7Z0zGs3pMif9Bb6b2x40k2cSkXZk4Pj5vOmvluUVmhpuG2wyxM6lISV4mdkVh9U40UJoVelMgRH3OVeDvrX4ZGtLl7fOhVQDIu7GJL1aMMNKpy/jPfBdaEpcWiAS1Nks+OdOULvhk1E6jzXScbQ91w/AezPca7zT7gyYe4VINniNSYguKcvCv6HSHR8oAKKEHEivtsYO1r9Rh1qeeZBDglPPFlrsE/b+QD0qCB9LU3R3nuui9kQtd+bfYgSIy/+EUkDe+WIxZpSsJPwFatl/cOdyr9OcdqejCyBspQp2h22LACCczc2zrwY//anotEkBrLrw=="`  
-`}`
-***
+下载Windows客户端（CLI）并解压缩，我们只需要`lightsocks-local.exe`。双击`lightsocks-local.exe`后会闪退。此时生成了一份配置文件`\Users\username\.lightsocks.json`，内容如下所示：
+```
+{
+"listen": ":7448",
+"remote": "",
+"password": ""
+}`
+```
+使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/lightsocks2/config.ini)时将该文件改成：
+```
+{
+"listen": "127.0.0.1:7448",
+"remote": "67.21.94.231:12345",
+"password": "WrcAn6RcHBDmFQirYR7Z0zGs3pMif9Bb6b2x40k2cSkXZk4Pj5vOmvluUVmhpuG2wyxM6lISV4mdkVh9U40UJoVelMgRH3OVeDvrX4ZGtLl7fOhVQDIu7GJL1aMMNKpy/jPfBdaEpcWiAS1Nks+OdOULvhk1E6jzXScbQ91w/AezPca7zT7gyYe4VINniNSYguKcvCv6HSHR8oAKKEHEivtsYO1r9Rh1qeeZBDglPPFlrsE/b+QD0qCB9LU3R3nuui9kQtd+bfYgSIy/+EUkDe+WIxZpSsJPwFatl/cOdyr9OcdqejCyBspQp2h22LACCczc2zrwY//anotEkBrLrw=="
+}
+```
 使用时双击运行`lightsocks-local.exe`。  
 - 上网软件的SOCKS5代理端口应与Lightsocks的本地监听端口一致，如免费代理服务中端口应为7448。
 # ※ Daze
@@ -67,11 +67,11 @@
 ## 2. 下载
 [下载页面](https://github.com/mohanson/daze/releases)
 ## 3. 推荐用法（Windows）
-下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`daze.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/DAZE/daze.bat)时输入代码：  
-***
-`@echo off`  
-`.\daze_windows_amd64.exe client -s 216.244.76.220:12345 -k dongtaiwang.com -l 127.0.0.1:3080 -dns 1.1.1.1:53`
-***
+下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`daze.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/DAZE/daze.bat)时输入代码：
+```
+@echo off
+.\daze_windows_amd64.exe client -s 216.244.76.220:12345 -k dongtaiwang.com -l 127.0.0.1:3080 -dns 1.1.1.1:53
+```
 使用时双击运行`daze.bat`。  
 - 上网软件的SOCKS5代理端口应与Daze的本地监听端口一致，如免费代理服务中端口应为3080。
 # ※ goflyway
@@ -82,9 +82,9 @@
 [下载页面](https://github.com/coyove/goflyway/releases)
 ## 3. 推荐用法（Windows）
 下载Windows客户端（CLI）并解压缩，在**同路径**新建一个`.bat`文件，如`goflyway.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/goflyway/goflyway.bat)时输入代码：  
-***
-`@echo off`  
-`.\goflyway.exe -l="127.0.0.1:8100" -up="cf://tr1.free99999.com:8880" -k="dongtaiwang.com"`
-***
+```
+@echo off
+.\goflyway.exe -l="127.0.0.1:8100" -up="cf://tr1.free99999.com:8880" -k="dongtaiwang.com"
+```
 使用时双击运行`goflyway.bat`。  
 - 上网软件的SOCKS5代理端口应与goflyway的本地监听端口一致，如免费代理服务中端口应为8100。
