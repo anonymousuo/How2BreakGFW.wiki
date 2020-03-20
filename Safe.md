@@ -15,21 +15,27 @@
 - 若使用便携版Firefox ESR，推荐按照如下的方法进行配置：  
 **①** 下载安装包并运行，得到一个`FirefoxPortableESR`文件夹。  
 **②** 把设置好的`user.js`复制到`FirefoxPortableESR`文件夹中。  
-**③** 在`FirefoxPortableESR`文件夹下新建一个`.bat`文件，比如`setup.bat`，输入如下代码并双击运行：  
-`@echo off`  
-`md .\Data\profilesafe`  
-`move .\user.js .\Data\profilesafe`  
-`del %0`  
-**④** 在`FirefoxPortableESR`文件夹下新建一个`.bat`文件，比如`safe.bat`，输入如下代码并双击运行：  
-`@echo off`  
-`.\App\Firefox64\firefox.exe -p safe -no-remote`  
+**③** 在`FirefoxPortableESR`文件夹下新建一个`.bat`文件，比如`setup.bat`，输入如下代码并双击运行：
+```
+@echo off
+md .\Data\profilesafe
+move .\user.js .\Data\profilesafe
+del %0
+```
+**④** 在`FirefoxPortableESR`文件夹下新建一个`.bat`文件，比如`safe.bat`，输入如下代码并双击运行：
+```
+@echo off
+.\App\Firefox64\firefox.exe -p safe -no-remote
+```
 在弹出的“创建配置文件向导”对话框中输入新的配置文件名称为`safe`，选择文件夹为`FirefoxPortableESR\Data\profilesafe`文件夹。（经过测试，在新环境中运行便携版Firefox ESR需要重新进行“创建配置文件向导”这一步。）  
 **⑤** 使用浏览器时双击运行`safe.bat`即可。  
-**⑥** 可以在`FirefoxPortableESR`文件夹下新建一个`.bat`文件，比如`clean.bat`，输入如下代码并双击运行：  
-`@echo off`  
-`rd /s /q .\App\Firefox`  
-`del .\FirefoxPortable.exe`  
-`del .\help.html`  
+**⑥** 可以在`FirefoxPortableESR`文件夹下新建一个`.bat`文件，比如`clean.bat`，输入如下代码并双击运行：
+```
+@echo off
+rd /s /q .\App\Firefox
+del .\FirefoxPortable.exe
+del .\help.html
+```
 `clean.bat`可以删除一些无用的文件，有助于节省硬盘空间。（每次下载安装包更新后都需要运行`clean.bat`，若浏览器设置了自动更新则不需要。）
 - 若使用Tor Browser，可以参考[官方用户手册](https://tb-manual.torproject.org/)。
 # ※ 代理
@@ -44,21 +50,27 @@
 - 参考[这个教程](https://github.com/anonymousuo/How2BreakGFW/wiki/Client)中多种代理服务的使用方法。
 - 使用Firefox ESR时Tor的配置和运行参考如下操作：   
 **①** 下载Tor的Windows 专家套件并解压，得到2个文件夹，分别是`Data`和`Tor`。  
-**②** 在`Data`和`Tor`文件夹的同路径新建一个`.bat`文件，比如`setup.bat`，输入如下代码并双击运行：  
-`@echo off`  
-`md .\Tor\Data`  
-`move .\Data\Tor\geoip .\Tor\Data`  
-`move .\Data\Tor\geoip6 .\Tor\Data`  
-`rd /s /q .\Data`  
-`del %0`  
-**③** 在`Tor\Data`文件夹中新建一个`torrc`文件，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)输入如下代码（`port`表示代理服务的本地监听端口）：  
-`Socks5Proxy 127.0.0.1:port`  
-`GeoIPFile .\Data\geoip`  
-`GeoIPv6File .\Data\geoip6`  
-`ExcludeNodes {cn},{hk},{mo},{kp},{ir},{sy},{pk},{cu},{vn},{ru},{by}`  
-**④** 在`Tor`文件夹中新建一个`.bat`文件，比如`tor.bat`，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)输入如下代码：  
-`@echo off`  
-`.\tor.exe -f .\Data\torrc --DataDirectory .\Data`  
+**②** 在`Data`和`Tor`文件夹的同路径新建一个`.bat`文件，比如`setup.bat`，输入如下代码并双击运行：
+```
+@echo off
+md .\Tor\Data
+move .\Data\Tor\geoip .\Tor\Data
+move .\Data\Tor\geoip6 .\Tor\Data
+rd /s /q .\Data
+del %0
+```
+**③** 在`Tor\Data`文件夹中新建一个`torrc`文件，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)输入如下代码（`port`表示代理服务的本地监听端口）：
+```
+Socks5Proxy 127.0.0.1:port
+GeoIPFile .\Data\geoip
+GeoIPv6File .\Data\geoip6
+ExcludeNodes {cn},{hk},{mo},{kp},{ir},{sy},{pk},{cu},{vn},{ru},{by}
+```
+**④** 在`Tor`文件夹中新建一个`.bat`文件，比如`tor.bat`，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)输入如下代码：
+```
+@echo off
+.\tor.exe -f .\Data\torrc --DataDirectory .\Data
+```
 使用时先运行代理服务再双击运行`tor.bat`即可。
 - 使用Tor Browser时需要先运行代理服务再设置Tor Browser的网桥和代理。
 # ※ 虚拟机或沙盒
