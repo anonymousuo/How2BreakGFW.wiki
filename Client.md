@@ -1,11 +1,11 @@
 *软件筛选标准：代码开源、用法傻瓜、效果稳定*
-# 目录
-- [Brook](#-brook)
-- [geph](#-geph)
-- [Lightsocks](#-lightsocks)
-- [Daze](#-daze)
-- [goflyway](#-goflyway)
----
+|目录|
+|:--|
+|[Brook](#-brook)|
+|[geph](#-geph)|
+|[Lightsocks](#-lightsocks)|
+|[Daze](#-daze)|
+|[goflyway](#-goflyway)|
 # ※ Brook
 ## 1. 介绍
 - 官方没有提供代理服务。自己搭建代理服务参考[这个教程](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)，免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)。
