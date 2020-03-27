@@ -24,8 +24,8 @@
 .\brook_windows_amd64.exe wsclient -l 127.0.0.1:2080 -i 127.0.0.1 -s wss://www.free4444.xyz:443 -p dongtaiwang.com
 ```
 使用时双击运行`brook.bat`。  
-- 上网软件的SOCKS5代理端口应与Brook的本地监听端口一致，如免费代理服务中端口应为2080。  
-- 为了使科学上网的体验更加方便，推荐使用浏览器插件[SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)。Chrome浏览器点击[这个页面](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif?hl=zh-CN)安装，FireFox浏览器点击[这个页面](https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/)安装。  
+- 上网软件的SOCKS5代理端口应与Brook的本地监听端口一致，如免费代理服务中端口应为2080（建议修改默认本地监听端口）。  
+- 为了使科学上网的体验更加方便，推荐使用浏览器插件[SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)。Chrome浏览器点击[这个页面](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif?hl=zh-CN)安装，FireFox浏览器点击[这个页面](https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/)安装。推荐使用[gfwlist](https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt)。
 # ※ geph
 ## 1. 介绍
 - 官方提供代理服务，无账号密码可以使用但可能无法配置参数（待验证）。  
