@@ -12,11 +12,12 @@
 参考[这篇博客](https://www.moerats.com/archives/387/)。  
 ① 运行如下命令：
 ```
-wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && bash tcp.sh
+wget -N --no-check-certificate https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh && chmod +x tcp.sh && bash tcp.sh
 ```
 ② 在**内核管理**栏位选择一个（删除内核时选择**No**）。  
 ③ 运行命令`bash tcp.sh`并在**加速管理**栏位选择一个。
 - 如果出现“ERROR: The certificate of XXX is not trusted”的问题，则运行命令`apt-get install ca-certificates -y`（参考[这篇文章](https://www.douban.com/note/647781643/)）
+- 在[这里](http://wget.addictivecode.org/FrequentlyAskedQuestions.html#download)下载`wget`，更多`wget`命令在[这里](https://www.gnu.org/software/wget/manual/wget.html)。
 ## 3. 安装Brook
 参考[官方用法](https://github.com/txthinking/brook/wiki/How-to-run-Brook-Server)运行如下命令：
 ```
