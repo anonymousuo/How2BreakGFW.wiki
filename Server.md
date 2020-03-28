@@ -9,7 +9,7 @@
 ③ 在*命令模式*运行命令`:wq`。  
 ④ 运行命令`service sshd restart`。
 ## 2. 安装BBR脚本
-参考[这篇博客](https://www.moerats.com/archives/387/)  
+参考[这篇博客](https://www.moerats.com/archives/387/)。  
 ① 运行如下命令：
 ```
 wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && bash tcp.sh
