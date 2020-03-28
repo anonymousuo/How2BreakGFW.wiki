@@ -48,7 +48,7 @@
 "listen": ":7448",
 "remote": "",
 "password": ""
-}`
+}
 ```
 使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/lightsocks2/config.ini)时将该文件改成：
 ```
