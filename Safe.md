@@ -6,7 +6,7 @@
 |[虚拟机或沙盒](#-%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%88%96%E6%B2%99%E7%9B%92)|
 # ※ 浏览器
 ## 1. 介绍
-- 推荐使用[Firefox ESR](https://support.mozilla.org/zh-CN/kb/switch-to-firefox-extended-support-release-esr)，它与[Firefox](https://www.mozilla.org/zh-CN/firefox/new/)的不同之处可以看[这里](https://support.mozilla.org/zh-CN/kb/%E5%A6%82%E4%BD%95%E9%80%89%E6%8B%A9Firefox%E5%8D%87%E7%BA%A7%E6%B8%A0%E9%81%93)。可以通过设置`user.js`的方式让Firefox ESR更安全。
+- 推荐使用[Firefox ESR](https://support.mozilla.org/zh-CN/kb/switch-to-firefox-extended-support-release-esr)，它与[Firefox](https://www.mozilla.org/zh-CN/firefox/new/)的不同之处可以看[这里](https://support.mozilla.org/zh-CN/kb/%E5%A6%82%E4%BD%95%E9%80%89%E6%8B%A9Firefox%E5%8D%87%E7%BA%A7%E6%B8%A0%E9%81%93)。可以通过设置[`user.js`](http://kb.mozillazine.org/User.js_file)的方式让Firefox ESR更安全。
 - 不想自己配置浏览器的话推荐使用[Tor Browser](https://www.torproject.org/zh-CN/)。
 ## 2. 下载
 - Firefox ESR的官方下载链接是[这个](https://download.mozilla.org/?product=firefox-esr-latest-ssl&os=win64&lang=zh-CN)，下载页面在[这里](https://www.mozilla.org/zh-CN/firefox/all/#product-desktop-esr)。也可以选择[便携版Firefox ESR](https://portableapps.com/apps/internet/firefox-portable-esr)。
