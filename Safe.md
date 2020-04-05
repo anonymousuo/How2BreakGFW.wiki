@@ -27,9 +27,10 @@ del %0
 **④** 在`FirefoxPortableESR`文件夹下新建一个`.bat`文件，比如`safe.bat`，输入如下代码并双击运行：
 ```
 @echo off
-.\App\Firefox64\firefox.exe -p safe -no-remote
+.\App\Firefox64\firefox.exe -no-remote -profile .\Data\profilesafe
 ```
-在弹出的“创建配置文件向导”对话框中输入新的配置文件名称为`safe`，选择文件夹为`FirefoxPortableESR\Data\profilesafe`文件夹。（经过测试，在新环境中运行便携版Firefox ESR需要重新进行“创建配置文件向导”这一步。）  
+- Firefox的更多命令行参数参考[官方说明](https://developer.mozilla.org/en-US/docs/Mozilla/Command_Line_Options)和[ghacks.net](https://www.ghacks.net/2017/10/08/the-most-important-firefox-command-line-options/)。
+
 **⑤** 使用浏览器时双击运行`safe.bat`即可。  
 **⑥** 可以在`FirefoxPortableESR`文件夹下新建一个`.bat`文件，比如`clean.bat`，输入如下代码并双击运行：
 ```
