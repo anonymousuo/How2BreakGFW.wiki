@@ -18,12 +18,14 @@
 @echo off
 .\brook_windows_amd64.exe client -l 127.0.0.1:1080 -i 127.0.0.1 -s server_address:port -p password
 ```
+- 官方默认使用SOCKS5代理，若需要HTTP(S)代理可以参考[官方说明](https://github.com/txthinking/brook#socks5-to-http)。
+---
 使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)时输入代码：
 ```
 @echo off
 .\brook_windows_amd64.exe wsclient -l 127.0.0.1:2080 -i 127.0.0.1 -s wss://tr2.free4444.xyz:443 -p dongtaiwang.com
 ```
-使用时双击运行`brook.bat`。  
+使用时双击运行`brook.bat`。
 - 上网软件的SOCKS5代理端口应与Brook的本地监听端口一致，如免费代理服务中端口应为2080（建议修改默认本地监听端口）。  
 - 为了使科学上网的体验更加方便，推荐使用浏览器插件[SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega)。Chrome浏览器点击[这个页面](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif?hl=zh-CN)安装，FireFox浏览器点击[这个页面](https://addons.mozilla.org/zh-CN/firefox/addon/switchyomega/)安装。推荐使用[gfwlist](https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt)。
 # ※ geph
