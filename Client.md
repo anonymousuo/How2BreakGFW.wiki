@@ -21,7 +21,7 @@
 使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)时输入代码：
 ```
 @echo off
-.\brook_windows_amd64.exe wsclient -l 127.0.0.1:2080 -i 127.0.0.1 -s wss://www.free4444.xyz:443 -p dongtaiwang.com
+.\brook_windows_amd64.exe wsclient -l 127.0.0.1:2080 -i 127.0.0.1 -s wss://tr2.free4444.xyz:443 -p dongtaiwang.com
 ```
 使用时双击运行`brook.bat`。  
 - 上网软件的SOCKS5代理端口应与Brook的本地监听端口一致，如免费代理服务中端口应为2080（建议修改默认本地监听端口）。  
@@ -54,8 +54,8 @@
 ```
 {
 "listen": "127.0.0.1:7448",
-"remote": "67.21.94.231:12345",
-"password": "WrcAn6RcHBDmFQirYR7Z0zGs3pMif9Bb6b2x40k2cSkXZk4Pj5vOmvluUVmhpuG2wyxM6lISV4mdkVh9U40UJoVelMgRH3OVeDvrX4ZGtLl7fOhVQDIu7GJL1aMMNKpy/jPfBdaEpcWiAS1Nks+OdOULvhk1E6jzXScbQ91w/AezPca7zT7gyYe4VINniNSYguKcvCv6HSHR8oAKKEHEivtsYO1r9Rh1qeeZBDglPPFlrsE/b+QD0qCB9LU3R3nuui9kQtd+bfYgSIy/+EUkDe+WIxZpSsJPwFatl/cOdyr9OcdqejCyBspQp2h22LACCczc2zrwY//anotEkBrLrw=="
+"remote": "45.147.201.216:22222",
+"password": "qZhwU90scbQmIOhyvAdn4m9Z59/H9v6NnsaE1suGpyW191h1YCoEBl0vKXcdyTWOrk3MefBMgr26iAXaPsR7GkX6z/S72PllO5z8uZ1ko1wPyEnvq+U0zQs5M2ufbCeLwh+yimoMeACkUFIUP5nUUX/bsJoRLiRjqCISfUS4g6+WpjqF+xxGbqrOGSHy016gQMAVwwN6fLZLweEyk+TQZlsBLZDzjDzsoUe+V5QwdhdDfgiXia1oGyMrTvg3dEixPWHx2evgE4DepShpkmJCVY/mkQIe/fUOOEqb0jHRTxYQlaL/Vr+B1deH6eq33AruxQntVLMYNlpB421zyqwNXw=="
 }
 ```
 使用时双击运行`lightsocks-local.exe`。  
@@ -70,7 +70,7 @@
 下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`daze.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/DAZE/daze.bat)时输入代码：
 ```
 @echo off
-.\daze_windows_amd64.exe client -s 216.244.76.220:12345 -k dongtaiwang.com -l 127.0.0.1:3080 -dns 1.1.1.1:53
+.\daze_windows_amd64.exe client -s 45.144.3.201:33333 -k dongtaiwang.com -l 127.0.0.1:3080 -dns 1.1.1.1:53
 ```
 使用时双击运行`daze.bat`。  
 - 上网软件的SOCKS5代理端口应与Daze的本地监听端口一致，如免费代理服务中端口应为3080。
@@ -84,7 +84,7 @@
 下载Windows客户端（CLI）并解压缩，在**同路径**新建一个`.bat`文件，如`goflyway.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/goflyway/goflyway.bat)时输入代码：  
 ```
 @echo off
-.\goflyway.exe -l="127.0.0.1:8100" -up="cf://tr1.free99999.com:8880" -k="dongtaiwang.com"
+.\goflyway.exe -l="127.0.0.1:8100" -up="cf://tr1.free99999.com:8080" -k="dongtaiwang.com"
 ```
 使用时双击运行`goflyway.bat`。  
 - 上网软件的SOCKS5代理端口应与goflyway的本地监听端口一致，如免费代理服务中端口应为8100。
