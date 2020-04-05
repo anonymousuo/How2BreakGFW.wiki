@@ -65,7 +65,7 @@ move .\Data\Tor\geoip6 .\Tor\Data
 rd /s /q .\Data
 del %0
 ```
-**③** 在`Tor\Data`文件夹中新建一个`torrc`文件，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)的 **GENERAL OPTIONS** 输入如下代码（`port`表示代理服务的本地监听端口）：
+**③** 在`Tor\Data`文件夹中新建一个`torrc`文件，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)的 **GENERAL OPTIONS**  和 **CLIENT OPTIONS** 输入如下代码（`port`表示代理服务的本地监听端口）：
 ```
 DataDirectory .\Data
 Socks5Proxy 127.0.0.1:port
@@ -73,6 +73,8 @@ GeoIPFile .\Data\geoip
 GeoIPv6File .\Data\geoip6
 ExcludeNodes {cn},{hk},{mo},{kp},{ir},{sy},{pk},{cu},{vn},{ru},{by}
 ```
+- 如果对节点有要求，可以用`EntryNodes`规定入口节点，`MiddleNodes`规定中间节点，`ExitNodes`规定出口节点。
+
 **④** 在`Tor`文件夹中新建一个`.bat`文件，比如`tor.bat`，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)的 **COMMAND-LINE OPTIONS** 输入如下代码：
 ```
 @echo off
