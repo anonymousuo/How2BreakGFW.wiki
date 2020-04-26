@@ -20,14 +20,12 @@
 **②** 把设置好的`user.js`复制到`FirefoxPortableESR`文件夹中。  
 **③** 在`FirefoxPortableESR`文件夹下新建一个`.bat`文件，比如`setup.bat`，输入如下代码并双击运行：
 ```
-@echo off
 md .\Data\profilesafe
 move .\user.js .\Data\profilesafe
 del %0
 ```
 **④** 在`FirefoxPortableESR`文件夹下新建一个`.bat`文件，比如`safe.bat`，输入如下代码并双击运行：
 ```
-@echo off
 .\App\Firefox64\firefox.exe -no-remote -profile .\Data\profilesafe
 ```
 - Firefox的更多命令行参数参考[官方说明](https://developer.mozilla.org/en-US/docs/Mozilla/Command_Line_Options)和[ghacks.net](https://www.ghacks.net/2017/10/08/the-most-important-firefox-command-line-options/)。
@@ -35,7 +33,6 @@ del %0
 **⑤** 使用浏览器时双击运行`safe.bat`即可。  
 **⑥** 可以在`FirefoxPortableESR`文件夹下新建一个`.bat`文件，比如`clean.bat`，输入如下代码并双击运行：
 ```
-@echo off
 rd /s /q .\App\Firefox
 del .\FirefoxPortable.exe
 del .\help.html
@@ -58,7 +55,6 @@ del .\help.html
 **①** 下载Tor的Windows 专家套件并解压，得到2个文件夹，分别是`Data`和`Tor`。  
 **②** 在`Data`和`Tor`文件夹的同路径新建一个`.bat`文件，比如`setup.bat`，输入如下代码并双击运行：
 ```
-@echo off
 md .\Tor\Data
 move .\Data\Tor\geoip .\Tor\Data
 move .\Data\Tor\geoip6 .\Tor\Data
@@ -77,7 +73,6 @@ ExcludeNodes {cn},{hk},{mo},{kp},{ir},{sy},{pk},{cu},{vn},{ru},{by}
 
 **④** 在`Tor`文件夹中新建一个`.bat`文件，比如`tor.bat`，参考[官方说明](https://2019.www.torproject.org/docs/tor-manual.html.en)的 **COMMAND-LINE OPTIONS** 输入如下代码：
 ```
-@echo off
 .\tor.exe -f .\Data\torrc
 ```
 使用时先运行代理服务再双击运行`tor.bat`即可。
