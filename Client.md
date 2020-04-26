@@ -15,14 +15,12 @@
 ## 3. 推荐用法（Windows）
 下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`brook.bat`。自建代理服务时可参考[官方说明](https://github.com/txthinking/brook#client)输入代码：
 ```
-@echo off
 .\brook_windows_amd64.exe client -l 127.0.0.1:1080 -i 127.0.0.1 -s server_address:port -p password
 ```
 - 官方默认使用SOCKS5代理，若需要HTTP(S)代理可以参考[官方说明](https://github.com/txthinking/brook#socks5-to-http)。
 ---
 使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)时输入代码：
 ```
-@echo off
 .\brook_windows_amd64.exe wsclient -l 127.0.0.1:2080 -i 127.0.0.1 -s wss://tr2.free4444.xyz:443 -p dongtaiwang.com
 ```
 使用时双击运行`brook.bat`。
@@ -71,7 +69,6 @@
 ## 3. 推荐用法（Windows）
 下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`daze.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/DAZE/daze.bat)时输入代码：
 ```
-@echo off
 .\daze_windows_amd64.exe client -s 51.15.3.162:8880 -k dongtaiwang.com -l 127.0.0.1:3080 -dns 8.8.8.8:53
 ```
 使用时双击运行`daze.bat`。  
@@ -85,7 +82,6 @@
 ## 3. 推荐用法（Windows）
 下载Windows客户端（CLI）并解压缩，在**同路径**新建一个`.bat`文件，如`goflyway.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/goflyway/goflyway.bat)时输入代码：  
 ```
-@echo off
 .\goflyway.exe -l="127.0.0.1:8100" -up="cf://tr2.free99999.com:8080" -k="dongtaiwang.com"
 ```
 使用时双击运行`goflyway.bat`。  
