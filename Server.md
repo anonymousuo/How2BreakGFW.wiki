@@ -26,10 +26,24 @@ wget -N --no-check-certificate https://github.com/txthinking/brook/releases/down
 官方推出了基于[nami](https://github.com/txthinking/nami)和[joker](https://github.com/txthinking/joker)的[教程](https://talks.txthinking.com/slides/nami-joker-brook.slide)，更加简便：
 ```
 curl https://raw.githubusercontent.com/txthinking/nami/master/install.sh | bash && exec -l $SHELL
-nami install github.com/txthinking/joker    
+nami install github.com/txthinking/joker
 nami install github.com/txthinking/brook
 joker brook server -l :9999 -p 111111
 ```
+---
+[官方](https://talks.txthinking.com/slides/nami-joker-brook.slide#12)还给出了`joker`的一些基本用法。使用`joker`查看后台运行的命令列表：
+```
+joker list
+```
+使用`joker`停止某个命令, 比如97416：
+```
+joker stop 97416
+```
+使用joker查看某个命令日志, 比如97416：
+```
+joker log 97416
+```
+---
 或安装ToyoDAdoubi的[一键脚本](https://github.com/ToyoDAdoubi/doubi#brooksh)：
 ```
 wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/doubi/master/brook.sh && chmod +x brook.sh && bash brook.sh
