@@ -8,7 +8,7 @@
 ② 将`Port 22`改成`Port XXX`（关于vi编辑器的使用方法可以参考[这个页面](https://www.ibm.com/developerworks/cn/linux/l-lpic1-v3-103-8/)）。  
 ③ 在*命令模式*运行命令`:wq`。  
 ④ 运行命令`service sshd restart`。
-## 2. 安装BBR脚本
+## 2. 安装BBR脚本（可选）
 参考[这篇博客](https://www.moerats.com/archives/387/)。  
 ① 运行如下命令：
 ```
@@ -22,6 +22,13 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/chiakge/Linux-N
 参考[官方用法](https://github.com/txthinking/brook/wiki/How-to-run-Brook-Server)运行如下命令：
 ```
 wget -N --no-check-certificate https://github.com/txthinking/brook/releases/download/vxxx/brook && chmod +x brook && nohup ./brook server -l :port -p password &
+```
+官方推出了基于[nami](https://github.com/txthinking/nami)和[joker](https://github.com/txthinking/joker)的[教程](https://talks.txthinking.com/slides/nami-joker-brook.slide)，更加简便：
+```
+curl https://raw.githubusercontent.com/txthinking/nami/master/install.sh | bash && exec -l $SHELL
+nami install github.com/txthinking/joker    
+nami install github.com/txthinking/brook
+joker brook server -l :9999 -p 111111
 ```
 或安装ToyoDAdoubi的[一键脚本](https://github.com/ToyoDAdoubi/doubi#brooksh)：
 ```
