@@ -9,7 +9,7 @@
 # ※ Brook
 ## 1. 介绍
 - 官方没有提供代理服务。自己搭建代理服务参考[这个教程](https://github.com/anonymousuo/How2BreakGFW/wiki/Server)，免费代理服务可以参考[这个](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)。
-- 基本用法参考[官方GitHub](https://github.com/txthinking/brook)，更多内容参考[官方Wiki](https://github.com/txthinking/brook/wiki)。
+- 基本用法参考[官方GitHub](https://github.com/txthinking/brook)，更多内容参考[官方Wiki](https://github.com/txthinking/brook/wiki)。官方推出了更加简单易懂的[教程](https://talks.txthinking.com/slides/brook.slide)。
 ## 2. 下载
 [下载页面](https://github.com/txthinking/brook/releases)
 ## 3. 推荐用法（Windows）
