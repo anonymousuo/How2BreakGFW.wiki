@@ -54,8 +54,8 @@
 ```
 {
 "listen": "127.0.0.1:7448",
-"remote": "46.17.42.195:80",
-"password": "9z4lYlvC/HQ5RbUnQJSxRiHTbA9rNnqPCkfzYDdmFm8YV7C+CBQacdV4OK5hKpeogG3f9swVOyNM27n6mzqTIq9PL6r4aH4DY4FSMyxIhv6Okb39DaFEuoOH8f+Mzb8xiB+f7+5VXBdLiW4Q2A6euHzoafAMyNYJErZ9JDXy6bvhVJg02o0grS4ckvmZyS2F7GpenKtZ4GRRcEPLhAVQSefFp4LjAX92ncrZWFNW0MQRZ0owzkHii6DdGXOKACjUG9ImdQak+x60TerkWrflwKUCB12jP9713AQTx7LDe6nGmqK8kMF3lpULXzLPQimmrPTXTh15cmXrK9E9POaz7Q=="
+"remote": "46.17.42.195:10000",
+"password": "UL4E9xiuXGzrl9F95pX/7d+2hrLc2rtyy9SObhOF28BbRNPqhMnj8ZtdHtYDeMQFJFXNvygKJkyZpFqcCSKog5T4ZQbVIS5g6fVxQS3OiDXQ6G2ifCq1SZ+Axizd5Yk7NBtIDKdwEhCR9jx0jfz+uYxvuMqpUsGm3hx2Y3m3ZGFGUyM3WV4llrqKUcMpc4/voLw20sdiM01AR+RF7K+Y5zKx84EW4kI6GT57kKFODwvYs1ejPa0gAL0BwjE4VAed7ic/DgIVH2b78qVKWGjwZxFLGhSrxRf5dbAdVjCS2eHIQ/STemv9CGp+X4earJ76zzngT3+CtMwrDWmqd9eLLw=="
 }
 ```
 使用时双击运行`lightsocks-local.exe`。  
@@ -82,7 +82,7 @@
 ## 3. 推荐用法（Windows）
 下载Windows客户端（CLI）并解压缩，在**同路径**新建一个`.bat`文件，如`goflyway.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/goflyway/goflyway.bat)时输入代码：  
 ```
-.\goflyway.exe -l="127.0.0.1:8100" -up="cf://tr2.free99999.com:8080" -k="dongtaiwang.com"
+.\goflyway.exe -l="127.0.0.1:8100"  -up="cf://tr7.free5555.site:2095"  -k="dongtaiwang.com"
 ```
 使用时双击运行`goflyway.bat`。  
 - 上网软件的SOCKS5代理端口应与goflyway的本地监听端口一致，如免费代理服务中端口应为8100。
