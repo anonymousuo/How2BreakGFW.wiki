@@ -21,7 +21,7 @@
 ---
 使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)时输入代码：
 ```
-.\brook_windows_amd64.exe wsclient -l 127.0.0.1:2080 -i 127.0.0.1 -s wss://tr2.freedom102.xyz:443 -p dongtaiwang.com
+.\brook_windows_amd64.exe wsclient -l 127.0.0.1:2080 -i 127.0.0.1 -s wss://tr8.freedom102.xyz:443 -p dongtaiwang.com
 ```
 使用时双击运行`brook.bat`。
 - 上网软件的SOCKS5代理端口应与Brook的本地监听端口一致，如免费代理服务中端口应为2080（建议修改默认本地监听端口）。  
@@ -69,7 +69,7 @@
 ## 3. 推荐用法（Windows）
 下载Windows客户端（CLI），在**同路径**新建一个`.bat`文件，如`daze.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/DAZE/daze.bat)时输入代码：
 ```
-.\daze_windows_amd64.exe client -s 45.89.197.71:8880 -k "dongtaiwang.com??? 9ba" -l 127.0.0.1:3080 -dns 8.8.8.8:53
+.\daze_windows_amd64.exe client -s 64.32.6.246:12345 -k dongtaiwang.com -l 127.0.0.1:3080 -dns 8.8.8.8:53
 ```
 使用时双击运行`daze.bat`。  
 - 上网软件的SOCKS5代理端口应与Daze的本地监听端口一致，如免费代理服务中端口应为3080。
@@ -82,7 +82,7 @@
 ## 3. 推荐用法（Windows）
 下载Windows客户端（CLI）并解压缩，在**同路径**新建一个`.bat`文件，如`goflyway.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/goflyway/goflyway.bat)时输入代码：  
 ```
-.\goflyway.exe -l="127.0.0.1:8100"  -up="89.163.225.161:8080"  -k="dongtaiwang.com 666nice"
+.\goflyway.exe -l="127.0.0.1:8100"  -up="89.163.212.34:2052"  -k="dongtaiwang.com 123abc"
 ```
 使用时双击运行`goflyway.bat`。  
 - 上网软件的SOCKS5代理端口应与goflyway的本地监听端口一致，如免费代理服务中端口应为8100。
