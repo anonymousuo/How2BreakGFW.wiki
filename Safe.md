@@ -13,7 +13,7 @@
 - Firefox ESR的官方下载链接是[这个](https://download.mozilla.org/?product=firefox-esr-latest-ssl&os=win64&lang=zh-CN)，下载页面在[这里](https://www.mozilla.org/zh-CN/firefox/all/#product-desktop-esr)。也可以选择[便携版Firefox ESR](https://portableapps.com/apps/internet/firefox-portable-esr)。
 - Tor Browser的下载页面在[这里](https://www.torproject.org/zh-CN/download/languages/)。
 ## 3. 推荐用法
-若使用Firefox ESR，不论是安装版还是便携版，都推荐参考[`ghacks-user.js`](https://github.com/ghacksuserjs/ghacks-user.js/blob/master/user.js)配置`user.js`。也推荐阅读[这篇文章](https://restoreprivacy.com/firefox-privacy/)进行一些配置。
+若使用Firefox ESR，不论是安装版还是便携版，都推荐参考[`pyllyukko user.js`](https://raw.githubusercontent.com/pyllyukko/user.js/master/user.js)和[`arkenfox user.js`](https://raw.githubusercontent.com/arkenfox/user.js/master/user.js)配置`user.js`。也推荐阅读[这篇文章](https://restoreprivacy.com/firefox-privacy/)进行一些配置。
 ***
 若使用便携版Firefox ESR，推荐按照如下的方法进行配置：  
 **①** 下载安装包并运行，得到一个`FirefoxPortableESR`文件夹。  
