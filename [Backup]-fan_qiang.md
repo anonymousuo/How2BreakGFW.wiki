@@ -1,3 +1,4 @@
+*[原链接](https://raw.githubusercontent.com/TiantianPython/fan_qiang/master/README.md)*
 # 目录：
 ## [备注](#1)
 ## [世界网站导航](#2)
