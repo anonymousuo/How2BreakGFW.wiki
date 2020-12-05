@@ -51,3 +51,7 @@ nami remove github.com/txthinking/brook
 nami install github.com/txthinking/joker
 nami install github.com/txthinking/brook
 ```
+最后重启服务器：
+```
+reboot
+```
