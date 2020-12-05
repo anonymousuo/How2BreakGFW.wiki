@@ -36,12 +36,18 @@ joker brook server -l :9999 -p 111111
 ```
 wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/doubi/master/brook.sh && chmod +x brook.sh && bash brook.sh
 ```
-## 4. 更新/删除Brook
-若之前使用[nami](https://github.com/txthinking/nami)和[joker](https://github.com/txthinking/joker)安装Brook，则运行如下命令更新Brook：
+## 4. 更新Brook
+检查[nami](https://github.com/txthinking/nami)、[joker](https://github.com/txthinking/joker)和[brook](https://github.com/txthinking/brook)包的版本，并更新`nami`包：
 ```
-nami upgrade github.com/txthinking/brook
+nami upgrade github.com/txthinking/nami
 ```
-运行如下命令删除brook：
+更新`joker`和`brook`包之前可能需要先删除它们：
 ```
+nami remove github.com/txthinking/joker
 nami remove github.com/txthinking/brook
+```
+然后再安装：
+```
+nami install github.com/txthinking/joker
+nami install github.com/txthinking/brook
 ```
