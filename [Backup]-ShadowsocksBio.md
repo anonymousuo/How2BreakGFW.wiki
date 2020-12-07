@@ -1,3 +1,4 @@
+*[原链接](https://raw.githubusercontent.com/JadaGates/ShadowsocksBio/master/readme.md)*
 # Shadowsocks 笔记
 ![AUTHOR](https://img.shields.io/badge/AUTHOR-JingX-green.svg)
 ![LICENSE](https://img.shields.io/badge/LICENSE-CC--BY--SA--4.0-9cf.svg)
