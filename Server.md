@@ -20,42 +20,19 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/chiakge/Linux-N
 - 如果出现“ERROR: The certificate of XXX is not trusted”的问题，则运行命令`apt-get install ca-certificates -y`（参考[这篇文章](https://www.douban.com/note/647781643/)）。
 - 更多`wget`命令看[这里](https://www.gnu.org/software/wget/manual/wget.html)。
 ## 3. 安装Brook
-参考[官方用法](https://github.com/txthinking/brook/wiki/How-to-run-Brook-Server)运行如下命令：
+参考[官方用法](https://txthinking.github.io/brook/#/zh-cn/install-cli)运行如下命令：
 ```
-wget -N --no-check-certificate https://github.com/txthinking/brook/releases/download/vxxx/brook && chmod +x brook && nohup ./brook server -l :port -p password &
+curl -L https://github.com/txthinking/brook/releases/download/v20210401/brook_linux_amd64 -o /usr/bin/brook
+chmod +x /usr/bin/brook
+nohup brook server --listen :9999 --password hello &
 ```
-官方还推出了基于[nami](https://github.com/txthinking/nami)和[joker](https://github.com/txthinking/joker)的[教程](https://talks.txthinking.com/slides/nami-joker-brook.slide)，更加简便：
+官方还推出了基于[nami](https://github.com/txthinking/nami)，[joker](https://github.com/txthinking/joker)和[jinbe](https://github.com/txthinking/jinbe)的教程，更加简便：
 ```
-curl https://raw.githubusercontent.com/txthinking/nami/master/install.sh | bash && exec -l $SHELL
-nami install github.com/txthinking/joker
+curl -L https://git.io/getnami | bash && exec -l $SHELL
 nami install github.com/txthinking/brook
-joker brook server -l :9999 -p 111111
+nami install github.com/txthinking/joker
+nami install github.com/txthinking/jinbe
+jinbe joker brook server --listen :9999 --password hello
 ```
 ---
-或安装ToyoDAdoubi的[一键脚本](https://github.com/ToyoDAdoubi/doubi#brooksh)：
-```
-wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/doubi/master/brook.sh && chmod +x brook.sh && bash brook.sh
-```
-## 4. 更新Brook
-检查[nami](https://github.com/txthinking/nami)、[joker](https://github.com/txthinking/joker)和[brook](https://github.com/txthinking/brook)包的版本，并更新`nami`包：
-```
-nami upgrade github.com/txthinking/nami
-```
-更新`joker`和`brook`包之前可能需要先删除它们：
-```
-nami remove github.com/txthinking/joker
-nami remove github.com/txthinking/brook
-```
-然后再安装：
-```
-nami install github.com/txthinking/joker
-nami install github.com/txthinking/brook
-```
-重启服务器：
-```
-reboot
-```
-最后运行`brook`:
-```
-joker brook server -l :9999 -p 111111
-```
+或安装[Brook服务端安装脚本](https://brook-community.github.io/script/)。
