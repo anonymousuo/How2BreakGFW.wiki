@@ -36,3 +36,11 @@ jinbe joker brook server --listen :9999 --password hello
 ```
 ---
 或安装[Brook服务端安装脚本](https://brook-community.github.io/script/)。
+## 4. 更新Brook
+```
+joker list
+joker stop 999
+nami upgrade github.com/txthinking/brook
+jinbe joker brook server --listen :9999 --password hello
+reboot
+```
