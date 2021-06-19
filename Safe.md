@@ -80,7 +80,7 @@ ExcludeNodes {cn},{hk},{mo},{kp},{ir},{sy},{pk},{cu},{vn},{ru},{by}
 使用Tor Browser时需要先运行代理服务再设置Tor Browser的网桥和代理。
 # ※ 虚拟机或沙盒
 ## 1. 介绍
-通过代理可以匿名上网，为了防止黑客入侵推荐使用虚拟机或沙盒安全上网。Windows下可以选择[Hyper-V](https://docs.microsoft.com/zh-cn/virtualization/hyper-v-on-windows/)或[VirtualBox](https://www.virtualbox.org/)虚拟机，也可以选择[Windows 沙盒](https://docs.microsoft.com/zh-cn/windows-insider/at-home/whats-new-wip-at-home-1903#windows-%E6%B2%99%E7%9B%92windows-sandbox)或[Sandboxie](https://www.sandboxie.com/)沙盒。
+通过代理可以匿名上网，为了防止黑客入侵推荐使用虚拟机或沙盒安全上网。Windows下可以选择[Hyper-V](https://docs.microsoft.com/zh-cn/virtualization/hyper-v-on-windows/)或[VirtualBox](https://www.virtualbox.org/)虚拟机，也可以选择[Windows 沙盒](https://docs.microsoft.com/zh-cn/windows-insider/at-home/whats-new-wip-at-home-1903#windows-%E6%B2%99%E7%9B%92windows-sandbox)或[Sandboxie-Plus](https://sandboxie-plus.com/)沙盒。
 ## 2. 下载
 - Hyper-V内置于 **Windows 10 企业版、专业版或教育版**，无需单独下载；Windows 沙盒随 **Windows 10 专业版和企业版** 一起提供，也无需单独下载。
-- VirtualBox在[这个页面](https://www.virtualbox.org/wiki/Downloads)下载，Sandboxie在[这个页面](https://www.sandboxie.com/DownloadSandboxie)下载。
+- VirtualBox在[这个页面](https://www.virtualbox.org/wiki/Downloads)下载，Sandboxie在[这个页面](https://github.com/sandboxie-plus/Sandboxie/releases)下载。
