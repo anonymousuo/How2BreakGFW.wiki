@@ -41,6 +41,9 @@ jinbe joker brook server --listen :9999 --password hello
 joker list
 joker stop 999
 nami upgrade github.com/txthinking/brook
+nami upgrade github.com/txthinking/joker
+nami upgrade github.com/txthinking/jinbe
+nami upgrade github.com/txthinking/nami
 jinbe joker brook server --listen :9999 --password hello
 reboot
 ```
