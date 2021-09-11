@@ -20,7 +20,7 @@
 ---
 使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/brook/brook.bat)时输入代码：
 ```
-.\brook_windows_amd64.exe client -l 127.0.0.1:2080 -i 127.0.0.1 -s 149.28.67.65:12345 -p dongtaiwang.com
+.\brook_windows_amd64.exe client -l 127.0.0.1:2080 -i 127.0.0.1 -s 207.148.88.134:12345 -p dongtaiwang.com
 ```
 使用时双击运行`brook.bat`。
 - 上网软件的SOCKS5代理端口应与Brook的本地监听端口一致，如免费代理服务中端口应为2080（建议修改默认本地监听端口）。  
@@ -44,8 +44,8 @@
 ```
 {
 "listen": "127.0.0.1:7448",
-"remote": "45.66.156.162:23456",
-"password": "HXrZKHDdC8K9LuTGqmeusz7NwLjf1P5r8GOPWcqlZsekCh60sNpvyXvRu+dTjCnirwx4vBk3xL4YT/GxP46iXEfSNM9D9iYTyOWWcVXoLwFo4Ut0oflbXZLjWO+bMGTgMYZ33hWN7Cvt/5GJrMOmgAkc+J36UXkWRbfqnu6VEs58IDOf9Ele/UD18mCZuQ+/95rMNgSr0G4HTlII6QBaukwUfTiEYQ2QDpwCchEi5krLo8WHOTUsaesGOoqX2yH7gxuToC12wT1+TQNqVEJWbDLzstypFwWtmH91i1eFiEQQJUFf1db8p4JIYtNltjxGOyRtcyOBtdeo2JRQKh8nGg=="
+"remote": "149.28.83.191:34567",
+"password": "Sfhj65TmieGmIc7tQ7CuR8ELkUycs5v/UWWHiysT2kgWOXJcyzp3ogxiG+KIcwHjl04pL5ZpfqSpLsXDT61GlW1QYVNXfDWrPox2b42hEFms79eKJMzzNsl0+5r1sRUX+gnlgjsIo/aQ7EGPv6W5IAUynvRrDlIaBNu3ryYekt1mVV7QmdKYB10og7o/hX+OHxJsJSPGTQ0UHM8ZbpMRSsS7qLLAhC0YLHDW1PFx3FT3PB3pvs1L6la2WFpAMXoGvF+f7jdCuNX+geBqPYDC573H38gPhvxFW6BgnQrTA6p7ff11KgLKRPLwpwC0MGfo+eQ00d44aCcieTNktdjZeA=="
 }
 ```
 使用时双击运行`lightsocks-local.exe`。  
@@ -72,7 +72,7 @@
 ## 3. 推荐用法（Windows）
 下载Windows客户端（CLI）并解压缩，在**同路径**新建一个`.bat`文件，如`goflyway.bat`。使用[免费代理服务](https://gitlab.com/free9999/ipupdate/-/raw/master/goflyway/goflyway.bat)时输入代码：  
 ```
-.\goflyway.exe -l="127.0.0.1:8100"  -up="45.32.95.113:12345"  -k="dongtaiwang.com 123abc"
+.\goflyway.exe -l="127.0.0.1:8100"  -up="89.163.224.92:11111"  -k="dongtaiwang.com 123abc"
 ```
 使用时双击运行`goflyway.bat`。  
 - 上网软件的SOCKS5代理端口应与goflyway的本地监听端口一致，如免费代理服务中端口应为8100。
