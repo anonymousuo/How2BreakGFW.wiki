@@ -22,7 +22,7 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/chiakge/Linux-N
 ## 3. 安装Brook
 参考[官方用法](https://txthinking.github.io/brook/#/zh-cn/install-cli)运行如下命令：
 ```
-curl -L https://github.com/txthinking/brook/releases/download/v20210401/brook_linux_amd64 -o /usr/bin/brook
+curl -L https://github.com/txthinking/brook/releases/latest/download/brook_linux_amd64 -o /usr/bin/brook
 chmod +x /usr/bin/brook
 nohup brook server --listen :9999 --password hello &
 ```
