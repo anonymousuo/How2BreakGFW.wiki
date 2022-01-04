@@ -2,7 +2,7 @@
 
 ---
 1. clash
-- 在[clash官网](https://github.com/Dreamacro/clash/releases)下载软件。
+- 在[clash官网](https://github.com/Dreamacro/clash/releases)下载软件，在[这个链接](https://github.com/Dreamacro/maxmind-geoip/releases)下载`Country.mmdb`。
 - 把`clash-windows-amd64.exe`、`config.yaml`、`Country.mmdb`放入`clash`目录。
 - 创建`run.bat`，内容如下：
 ```
