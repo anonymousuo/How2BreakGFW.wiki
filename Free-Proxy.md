@@ -1,7 +1,7 @@
-*此文档参考[这个链接](https://github.com/Alvin9999/new-pac/wiki)（[备用地址1](https://tr1.freeair888.club/)，[备用地址2](https://hub.fastgit.org/Alvin9999/new-pac/wiki)）。*
-- 根据作者集成在压缩包内的4种代理工具，这里推荐clash和v2ray。
+*此文档参考[这个链接](https://github.com/Alvin9999/new-pac/wiki)（[备用地址1](https://tr1.freeair888.club/)，[备用地址2](https://hub.fastgit.org/Alvin9999/new-pac/wiki)）。根据作者集成在压缩包内的4种代理工具，这里推荐clash和v2ray。*
+
 ---
-- 首先是clash的使用方法。
+首先是clash的使用方法。
 - 在[clash官网](https://github.com/Dreamacro/clash/releases)下载软件。
 - 把`clash-windows-amd64.exe`、`config.yaml`、`Country.mmdb`放入`clash`目录。
 - 创建`run.bat`，内容如下：
