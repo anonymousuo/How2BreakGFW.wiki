@@ -17,7 +17,7 @@
 .\clash-windows-amd64.exe -d .
 ```
 - 如果在终端看到有任何节点不好用的，可以在`config.yaml`中删除`proxies`中的相关节点以及`proxy-groups`中的对应内容。
-- 通过[备用地址](https://www.youtube.com/c/%E9%98%BF%E4%BC%9F%E7%A7%91%E6%8A%80/videos)也可以找到免费节点配置文件。
+- 通过[这个链接](https://www.youtube.com/c/%E9%98%BF%E4%BC%9F%E7%A7%91%E6%8A%80/videos)也可以找到免费节点配置文件。
 ---
 2. v2ray
 - 在[v2ray官网](https://github.com/v2fly/v2ray-core/releases)（[镜像](https://hub.gothub.ga/v2fly/v2ray-core/releases)）下载压缩包并解压，在[aria2官网](https://github.com/aria2/aria2/releases)（[镜像](https://hub.gothub.ga/aria2/aria2/releases)）下载`aria2c.exe`，通过`update.bat`下载`config.json`。`update.bat`内容如下：
