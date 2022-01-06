@@ -2,8 +2,7 @@
 
 ---
 1. clash
-- 在[clash官网](https://github.com/Dreamacro/clash/releases)下载`clash-windows-amd64.exe`，在[这个链接](https://github.com/Dreamacro/maxmind-geoip/releases)下载`Country.mmdb`，在[aria2官网](https://github.com/aria2/aria2/releases)下载`aria2c.exe`，通过`update.bat`下载`config.yaml`。
-- `update.bat`内容如下：
+- 在[clash官网](https://github.com/Dreamacro/clash/releases)下载`clash-windows-amd64.exe`，在[这个链接](https://github.com/Dreamacro/maxmind-geoip/releases)下载`Country.mmdb`，在[aria2官网](https://github.com/aria2/aria2/releases)下载`aria2c.exe`，通过`update.bat`下载`config.yaml`。`update.bat`内容如下：
 ```
 .\aria2c.exe --continue --max-connection-per-server=10 --user-agent="Mozilla/5.0 (Windows NT 10.0; rv:68.0) Gecko/20100101 Firefox/68.0" --out="GreenFish.yaml" "https://raw.gothub.ga/ThekingMX1998/free-v2ray-code/master/Subscription/Clash/GreenFishYYDS"
 .\aria2c.exe --continue --max-connection-per-server=10 --user-agent="Mozilla/5.0 (Windows NT 10.0; rv:68.0) Gecko/20100101 Firefox/68.0" --out="config1.yaml" "https://gitlab.com/free9999/ipupdate/-/raw/master/clash/config.yaml"
@@ -21,8 +20,7 @@
 - 通过[备用地址](https://www.youtube.com/c/%E9%98%BF%E4%BC%9F%E7%A7%91%E6%8A%80/videos)也可以找到免费节点配置文件。
 ---
 2. v2ray
-- 在[v2ray官网](https://github.com/v2fly/v2ray-core/releases)下载压缩包并解压，在[aria2官网](https://github.com/aria2/aria2/releases)下载`aria2c.exe`，通过`update.bat`下载`config.json`。
-- `update.bat`内容如下：
+- 在[v2ray官网](https://github.com/v2fly/v2ray-core/releases)下载压缩包并解压，在[aria2官网](https://github.com/aria2/aria2/releases)下载`aria2c.exe`，通过`update.bat`下载`config.json`。`update.bat`内容如下：
 ```
 .\aria2c.exe --continue --max-connection-per-server=10 --user-agent="Mozilla/5.0 (Windows NT 10.0; rv:68.0) Gecko/20100101 Firefox/68.0" --out="config1.json" "https://gitlab.com/free9999/ipupdate/-/raw/master/v2rayN/config.json"
 .\aria2c.exe --continue --max-connection-per-server=10 --user-agent="Mozilla/5.0 (Windows NT 10.0; rv:68.0) Gecko/20100101 Firefox/68.0" --out="config2.json" "https://cdn.jsdelivr.net/gh/Alvin9999/PAC@latest/config.json"
