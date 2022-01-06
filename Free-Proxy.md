@@ -21,7 +21,7 @@
 ```
 - 把上述任意一个文件放入`clash`目录并改成`config.yaml`即可。
 - 如果在终端看到有任何节点不好用的，可以在`config.yaml`中删除`proxies`中的相关节点以及`proxy-groups`中的对应内容。
-- 通过[这个链接](https://www.youtube.com/c/%E9%98%BF%E4%BC%9F%E7%A7%91%E6%8A%80/videos)也可以找到免费节点配置文件。
+- 通过[备用地址1](https://www.youtube.com/c/%E9%98%BF%E4%BC%9F%E7%A7%91%E6%8A%80/videos)，[备用地址2](https://raw.gothub.ga/ThekingMX1998/free-v2ray-code/master/Subscription/Clash/GreenFishYYDS)也可以找到免费节点配置文件。
 ---
 2. v2ray
 - 在[v2ray官网](https://github.com/v2fly/v2ray-core/releases)下载软件。
