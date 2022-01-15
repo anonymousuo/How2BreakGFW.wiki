@@ -6,10 +6,12 @@
 - [下载地址](https://www.winxray.com/%e4%b8%8b%e8%bd%bd%e4%b8%ad%e5%bf%83)。[官网](https://github.com/TheMRLL/WinXray)有详细使用方法。
 - 订阅链接如下：
 ```
-https://cdn.jsdelivr.net/gh/freefq/free@master/v2
-https://api.buliang0.cf/easyclash
+https://proxies.bihai.cf/clash/proxie
+https://proxies.bihai.cf/vmess/sub
 https://dllx.tk/GreenFishYYDS
 https://dllx.tk/GreenFishYYDS-Clash
+https://cdn.jsdelivr.net/gh/freefq/free@master/v2
+https://api.buliang0.cf/easyclash
 https://gitlab.com/free9999/ipupdate/-/raw/master/v2rayN/config.json
 https://gitlab.com/free9999/ipupdate/-/raw/master/v2rayN/2/config.json
 https://cdn.jsdelivr.net/gh/Alvin9999/PAC@latest/config.json
