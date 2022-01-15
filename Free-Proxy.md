@@ -1,4 +1,4 @@
-**更新于2022年1月11日**  
+**更新于2022年1月15日**  
 ~~*此文档参考[这个链接](https://github.com/Alvin9999/new-pac/wiki)（[备用地址1](https://tr1.freeair888.club/)，[备用地址2](https://hub.fastgit.org/Alvin9999/new-pac/wiki)）。根据作者集成在压缩包内的4种代理工具，这里推荐clash和v2ray。*~~
 
 ---
