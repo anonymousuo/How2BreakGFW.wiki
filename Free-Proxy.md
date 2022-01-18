@@ -1,4 +1,4 @@
-**更新于2022年1月15日**  
+**更新于2022年1月18日**  
 ~~*此文档参考[这个链接](https://github.com/Alvin9999/new-pac/wiki)（[备用地址1](https://tr1.freeair888.club/)，[备用地址2](https://hub.fastgit.org/Alvin9999/new-pac/wiki)）。根据作者集成在压缩包内的4种代理工具，这里推荐clash和v2ray。*~~
 
 ---
@@ -6,12 +6,13 @@
 - [下载地址](https://www.winxray.com/%e4%b8%8b%e8%bd%bd%e4%b8%ad%e5%bf%83)。[官网](https://github.com/TheMRLL/WinXray)有详细使用方法。
 - 订阅链接如下：
 ```
-https://proxies.bihai.cf/clash/proxie
-https://proxies.bihai.cf/vmess/sub
 https://dllx.tk/GreenFishYYDS
 https://dllx.tk/GreenFishYYDS-Clash
+https://raw.fastgit.org/freefq/free/master/v2
 https://cdn.jsdelivr.net/gh/freefq/free@master/v2
 https://api.buliang0.cf/easyclash
+https://proxies.bihai.cf/clash/proxie
+https://proxies.bihai.cf/vmess/sub
 https://gitlab.com/free9999/ipupdate/-/raw/master/v2rayN/config.json
 https://gitlab.com/free9999/ipupdate/-/raw/master/v2rayN/2/config.json
 https://cdn.jsdelivr.net/gh/Alvin9999/PAC@latest/config.json
@@ -27,13 +28,7 @@ https://cdn.jsdelivr.net/gh/Alvin9999/pac2@latest/clash/3/config.yaml
 2. clash
 - 在[clash官网](https://github.com/Dreamacro/clash/releases)（[镜像](https://hub.gothub.ga/Dreamacro/clash/releases)）下载`clash-windows-amd64.exe`，在[这个链接](https://github.com/Dreamacro/maxmind-geoip/releases)（[镜像](https://hub.gothub.ga/Dreamacro/maxmind-geoip/releases)）下载`Country.mmdb`，在[aria2官网](https://github.com/aria2/aria2/releases)（[镜像](https://hub.gothub.ga/aria2/aria2/releases)）下载`aria2c.exe`，通过`update.bat`下载`config.yaml`。`update.bat`内容如下：
 ```
-.\aria2c.exe --out="GreenFishYYDS.yaml" "https://dllx.tk/GreenFishYYDS-Clash"
-.\aria2c.exe --out="config1.yaml" "https://gitlab.com/free9999/ipupdate/-/raw/master/clash/config.yaml"
-.\aria2c.exe --out="config2.yaml" "https://gitlab.com/free9999/ipupdate/-/raw/master/clash/2/config.yaml"
-.\aria2c.exe --out="config3.yaml" "https://gitlab.com/free9999/ipupdate/-/raw/master/clash/3/config.yaml"
-.\aria2c.exe --out="config4.yaml" "https://cdn.jsdelivr.net/gh/Alvin9999/pac2@latest/clash/config.yaml"
-.\aria2c.exe --out="config5.yaml" "https://cdn.jsdelivr.net/gh/Alvin9999/pac2@latest/clash/2/config.yaml"
-.\aria2c.exe --out="config6.yaml" "https://cdn.jsdelivr.net/gh/Alvin9999/pac2@latest/clash/3/config.yaml"
+.\aria2c.exe --out="config.yaml" "https://dllx.tk/GreenFishYYDS-Clash"
 ```
 - 把`clash-windows-amd64.exe`、`config.yaml`、`Country.mmdb`放入同一目录。创建`run.bat`，内容如下：
 ```
@@ -45,10 +40,7 @@ https://cdn.jsdelivr.net/gh/Alvin9999/pac2@latest/clash/3/config.yaml
 3. v2ray
 - 在[v2ray官网](https://github.com/v2fly/v2ray-core/releases)（[镜像](https://hub.gothub.ga/v2fly/v2ray-core/releases)）下载压缩包并解压，在[aria2官网](https://github.com/aria2/aria2/releases)（[镜像](https://hub.gothub.ga/aria2/aria2/releases)）下载`aria2c.exe`，通过`update.bat`下载`config.json`。`update.bat`内容如下：
 ```
-.\aria2c.exe --out="config1.json" "https://gitlab.com/free9999/ipupdate/-/raw/master/v2rayN/config.json"
-.\aria2c.exe --out="config2.json" "https://gitlab.com/free9999/ipupdate/-/raw/master/v2rayN/2/config.json"
-.\aria2c.exe --out="config3.json" "https://cdn.jsdelivr.net/gh/Alvin9999/PAC@latest/config.json"
-.\aria2c.exe --out="config4.json" "https://cdn.jsdelivr.net/gh/Alvin9999/PAC@latest/2/config.json"
+.\aria2c.exe --out="config.json" "https://dllx.tk/GreenFishYYDS"
 ```
 - 把`config.json`放入解压后的文件夹中。创建`run.bat`，内容如下：
 ```
