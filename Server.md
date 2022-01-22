@@ -3,7 +3,7 @@
 |:--|
 |[Brook](#-brook)|
 # ※ Brook
-## 1. 更改SSH端口
+## 1. 更改SSH端口（可选）
 ① 运行命令`vim /etc/ssh/sshd_config`。  
 ② 将`Port 22`改成`Port XXX`（关于vi编辑器的使用方法可以参考[这个页面](https://www.ibm.com/developerworks/cn/linux/l-lpic1-v3-103-8/)）。  
 ③ 在*命令模式*运行命令`:wq`。  
