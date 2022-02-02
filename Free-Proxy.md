@@ -24,7 +24,7 @@ https://dllx.tk/GreenFishYYDS-Clash
 ```
 https://raw.githubusercontent.com/umelabs/node.umelabs.dev/master/Subscribe/v2ray.md
 ```
-- [订阅项目6](https://github.com/TiantianPython/fan_qiang)
+- [订阅项目6](https://github.com/TiantianPython/fan_qiang)：
 ```
 https://proxies.bihai.cf/
 https://kf03.kingfu.cf/
