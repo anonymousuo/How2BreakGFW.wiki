@@ -44,18 +44,8 @@ jinbe joker brook server --listen :9999 --password hello
 sudo ufw allow 9999
 ```
 ## 5. 更新Brook
-方法一：
 ```
-bash <(curl -s https://bash.ooo/brook.sh)
-```
-方法二：
-```
-joker list
-joker stop 999
-nami upgrade github.com/txthinking/brook
-nami upgrade github.com/txthinking/joker
-nami upgrade github.com/txthinking/jinbe
-nami upgrade github.com/txthinking/nami
-jinbe joker brook server --listen :9999 --password hello
+nami install nami
+nami install brook
 reboot
 ```
