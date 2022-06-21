@@ -35,7 +35,7 @@ https://raw.fastgit.org/skywolf627/VmessActions/main/subscribe/vmess.txt
 ```
 https://raw.fastgit.org/freefq/free/master/v2
 ```
-- [订阅项目4](https://github.com/ThekingMX1998/free-v2ray-code)：
+- [订阅项目4](https://github.com/GreenFishStudio/GreenFish)：
 ```
 https://dllx.tk/GreenFishYYDS
 https://dllx.tk/GreenFishYYDS-Clash
